@@ -1,0 +1,4 @@
+/node_modules/
+/dist/
+/src/data/catalog.generated.json
+/src/data/brands.generated.json

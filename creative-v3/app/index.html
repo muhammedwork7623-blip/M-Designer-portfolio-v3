@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f5f9">
+    <meta name="description" content="محمد المصري — مصمم جرافيك وإعلانات سوشيال ميديا في مكة المكرمة. تصفح الأعمال ونسخها المنشورة.">
+    <link rel="icon" type="image/png" href="/M-Designer-portfolio-v3/creative-v3/brand/favicon-64.png">
+    <script>
+      document.addEventListener('error', (event) => {
+        const image = event.target;
+        if (!(image instanceof HTMLImageElement)) return;
+        const picture = image.closest('picture');
+        if (!picture) return;
+        const source = picture.querySelector('source');
+        if (source && image.dataset.fallbackUsed !== 'true') {
+          source.remove();
+          image.dataset.fallbackUsed = 'true';
+          image.src = image.dataset.fallbackSrc || image.src;
+          return;
+        }
+        picture.classList.add('picture-error');
+        picture.dataset.error = image.alt || 'Image unavailable';
+        image.hidden = true;
+      }, true);
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>محمد المصري — مصمم جرافيك | M DESIGNER</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content"><span class="lang-copy" data-ar="انتقل إلى المحتوى" data-en="Skip to content">انتقل إلى المحتوى</span></a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand-lockup" href="/M-Designer-portfolio-v3/creative-v3/">
+          <img src="/M-Designer-portfolio-v3/creative-v3/brand/logo-mark.webp" width="1024" height="1024" alt="" fetchpriority="high">
+          <span><strong>M DESIGNER</strong><small>MUHAMMAD AL-MASRI</small></span>
+        </a>
+        <nav class="primary-nav" aria-label="التنقل الرئيسي" data-aria-ar="التنقل الرئيسي" data-aria-en="Primary navigation">
+          <a href="#selected"><span class="lang-copy" data-ar="مختارات" data-en="Selected">مختارات</span></a>
+          <a href="#work"><span class="lang-copy" data-ar="الأعمال" data-en="Work">الأعمال</span></a>
+          <a href="#approach"><span class="lang-copy" data-ar="الخدمات" data-en="Services">الخدمات</span></a>
+          <a href="#about"><span class="lang-copy" data-ar="نبذة" data-en="About">نبذة</span></a>
+        </nav>
+        <div class="header-actions">
+          <a class="header-cv" href="/M-Designer-portfolio-v3/creative-v3/cv/"><span class="lang-copy" data-ar="السيرة" data-en="Résumé">السيرة</span></a>
+          <button class="language-button" type="button" data-language-toggle aria-label="EN — Switch to English" lang="en">EN</button>
+          <a class="header-contact" href="#contact"><span class="lang-copy" data-ar="تواصل" data-en="Contact">تواصل</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </header>
+    <main id="main-content" data-view="home"><!-- V3_STATIC_CONTENT --></main>
+    <footer class="site-footer"><div class="section-shell footer-inner">
+      <a class="brand-lockup brand-lockup--footer" href="/M-Designer-portfolio-v3/creative-v3/"><img src="/M-Designer-portfolio-v3/creative-v3/brand/logo-mark.webp" width="1024" height="1024" alt=""><span><strong>M DESIGNER</strong><small>MUHAMMAD AL-MASRI</small></span></a>
+      <p><span class="lang-copy" data-ar="تصميم جرافيك وإعلانات سوشيال ميديا · مكة المكرمة" data-en="Graphic design & social advertising · Makkah">تصميم جرافيك وإعلانات سوشيال ميديا · مكة المكرمة</span></p>
+      <p>© <span data-year>2026</span> M DESIGNER</p>
+    </div></footer>
+    <dialog class="work-dialog" data-work-dialog aria-labelledby="dialog-title"></dialog>
+    <div class="toast" data-toast aria-live="polite" aria-atomic="true"></div>
+    <noscript><p class="noscript-note">The portfolio remains available as project pages. Search and filters need JavaScript.</p></noscript>
+    <script type="module" src="../src/main.ts"></script>
+  </body>
+</html>

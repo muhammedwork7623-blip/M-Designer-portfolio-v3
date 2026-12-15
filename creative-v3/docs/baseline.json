@@ -1,0 +1,2365 @@
+{
+  "createdUtc": "2026-12-15T17:50:32.4743115Z",
+  "baselineCommit": "5da8e5dfdbccdedfb6bcef7edcdf3daa93a3c891",
+  "branch": "feature/m-designer-v3",
+  "remote": "https://github.com/muhammedwork7623-blip/M-Designer-portfolio.git",
+  "shallowClone": true,
+  "trackedFileCount": 470,
+  "protectedFiles": [
+    {
+      "path": ".gitignore",
+      "bytes": 146,
+      "sha256": "5065ccfdac72555e5a290b00d2a1ec3a1437b6571759db13284207693b4470f8"
+    },
+    {
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "093306375aab94dc8489c1c08a0fd4c7.txt",
+      "bytes": 34,
+      "sha256": "0a06c0ee6a10ababded8ef55c5cadaf0b334ed80d1ab65d7f352330427b0df58"
+    },
+    {
+      "path": "404.html",
+      "bytes": 2211,
+      "sha256": "7ca3d794d3f9eee88601eba1291b9bccbbaec146b9c2d1c3be4cf460a8c1195b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6282,
+      "sha256": "0a9cfc5a51c879365809e29608be5ac9592f7d1d7264762146ba44d5eee11aa0"
+    },
+    {
+      "path": "assets/brand/apple-touch-icon.png",
+      "bytes": 23500,
+      "sha256": "e704c75bb6edcacc04322da7e232c74ca69b3d658074a71645b00482b58bf35a"
+    },
+    {
+      "path": "assets/brand/favicon-32.png",
+      "bytes": 2005,
+      "sha256": "ce87d6c4977f8ddfa8e822b8e4c4a6d9cac6b0bfb473bbf45816d4696fb5f8ef"
+    },
+    {
+      "path": "assets/brand/favicon-48.png",
+      "bytes": 3458,
+      "sha256": "3d695ffc3e91a37c92b02d4c1581e63199b8dbd258b8ed05537b36419443c87d"
+    },
+    {
+      "path": "assets/brand/favicon.png",
+      "bytes": 4950,
+      "sha256": "d60df4bbf33f0c8df10032adcae2e3a5451324b6623ce6802f00ae749b571d7c"
+    },
+    {
+      "path": "assets/brand/m-lockup-blue.png",
+      "bytes": 37204,
+      "sha256": "526636ad423d8699b75820ad74ecae55bd87ce3d749ff8af9930849bb16fee32"
+    },
+    {
+      "path": "assets/brand/m-lockup-ink.png",
+      "bytes": 26158,
+      "sha256": "6f7bc73b07a16367231d2ec37e92f35ca5f601e1c6b2b4cb15aa7a59231ecb3f"
+    },
+    {
+      "path": "assets/brand/m-lockup-white.png",
+      "bytes": 35353,
+      "sha256": "31bb4271af9fe120ae0f36f8b3c78f5af88303a2b0b1dde7ab48741130a19040"
+    },
+    {
+      "path": "assets/brand/m-mark-blue.png",
+      "bytes": 16064,
+      "sha256": "3b4e508c9a11d34e46222bea7c2de3ad50f14999dda16cfdf181d54397e04f85"
+    },
+    {
+      "path": "assets/brand/m-mark-ink.png",
+      "bytes": 3714,
+      "sha256": "435e3095366a9b2834eccea7457a4694430e2b3d9300fd486cf8571f376313e1"
+    },
+    {
+      "path": "assets/brand/m-mark-white.png",
+      "bytes": 12650,
+      "sha256": "8ce05ebc91a944712c3d913ba4359c79c5b5a2e0c77e21ce6de7794b373b7e50"
+    },
+    {
+      "path": "assets/brand/og.png",
+      "bytes": 118010,
+      "sha256": "bf821cede861d020ae6257175b578ea1751f414f56720563eef8090f04a8f1c6"
+    },
+    {
+      "path": "assets/brands/al-adnan.png",
+      "bytes": 5949,
+      "sha256": "de92a6088d6c831379b35ebf45861a7e1faf24a52acd20113bfc5ab4226168b3"
+    },
+    {
+      "path": "assets/brands/al-musafir.png",
+      "bytes": 5314,
+      "sha256": "ca3f42cafcf7fd00ac157ee05ac10cffad77606817b5a6585e0598626dbd2c9f"
+    },
+    {
+      "path": "assets/brands/al-romansia.png",
+      "bytes": 8622,
+      "sha256": "0ca1ade6816ba15700056aacfcbe1648a3b804cb0609544cc05ed00abe7453b1"
+    },
+    {
+      "path": "assets/brands/al-ulali.png",
+      "bytes": 12009,
+      "sha256": "8a2af9426cba5eb7df2d2c59b942683fec9f4c46aef6c1f36bc92359967ad4c1"
+    },
+    {
+      "path": "assets/brands/al-yawm.png",
+      "bytes": 14087,
+      "sha256": "4f028e0794b0501762a36d8c01526b863fcd52f31bac40319bbcbcfb83241bd1"
+    },
+    {
+      "path": "assets/brands/albaik.png",
+      "bytes": 8327,
+      "sha256": "267177478e73e28f85f1adc76b4b72f0c1df37dcd04bca098c9cb919082d0f7b"
+    },
+    {
+      "path": "assets/brands/almarai.svg",
+      "bytes": 11629,
+      "sha256": "8826b26ee6defb84e7a20d44b20232582720912bd2f8126e1dd9d7739a456aef"
+    },
+    {
+      "path": "assets/brands/aseer-time.png",
+      "bytes": 10539,
+      "sha256": "61bcba6cb248f58bddb80196461de1e06f63f9172771e4b58270add0c720b535"
+    },
+    {
+      "path": "assets/brands/bajah.png",
+      "bytes": 5394,
+      "sha256": "520ada698f7d0ef3f23f83891fe50947143460f636c790e778879932be34ce53"
+    },
+    {
+      "path": "assets/brands/barns.png",
+      "bytes": 6204,
+      "sha256": "42048f8f6dd00150323d44aa62fc697dfd312e963ed4c0a647bbe197ba520168"
+    },
+    {
+      "path": "assets/brands/berain.png",
+      "bytes": 9834,
+      "sha256": "15780c76ae0270be853c6f8b6796bf5d5ec96a7db980a1ed78609b02821b28bf"
+    },
+    {
+      "path": "assets/brands/burger-mish.png",
+      "bytes": 11167,
+      "sha256": "25f3d5ab749f8ffacb79b3f4a5616339f1b86723ab7ae2c2b068f9bac02b83b3"
+    },
+    {
+      "path": "assets/brands/cake-house.png",
+      "bytes": 11415,
+      "sha256": "ea63e9a9da5dd32b8ee931f079f3e2d4d0924b47d763e8de20a9f7c194843a58"
+    },
+    {
+      "path": "assets/brands/centrepoint.png",
+      "bytes": 8949,
+      "sha256": "0cd2f2cbb82f5e3b7e429bcd7a281b4867ec4c0b52593802bf6ef849d632600a"
+    },
+    {
+      "path": "assets/brands/country.png",
+      "bytes": 14095,
+      "sha256": "f09f56906ae9c676788d35280497b0b446a75eaefdf619ff81b7168e0bb176ac"
+    },
+    {
+      "path": "assets/brands/dubai.svg",
+      "bytes": 46706,
+      "sha256": "7c367d47a7c2e25484f24c53215565c2579efb551bf4ba68f73638b662821a5f"
+    },
+    {
+      "path": "assets/brands/falafel-burak.png",
+      "bytes": 9080,
+      "sha256": "304dbc5d498e6820f524ca878116c129600274df6ce0a650612ac519d06c78f1"
+    },
+    {
+      "path": "assets/brands/ful-wazir.png",
+      "bytes": 13201,
+      "sha256": "c8f6406763aea117a7b2074f8977fb1da16d534be9f412f37217386c5e20aeef"
+    },
+    {
+      "path": "assets/brands/gofood.png",
+      "bytes": 8522,
+      "sha256": "212231abee4a0eaa29a61857f97dac5fdccde90b79637e2b49185903bed32610"
+    },
+    {
+      "path": "assets/brands/hungerstation.svg",
+      "bytes": 5863,
+      "sha256": "a3c17578d8ea0ea60260e26719073515c52e999afa90f1e113ac3c5be9510c00"
+    },
+    {
+      "path": "assets/brands/indomie.png",
+      "bytes": 8281,
+      "sha256": "37f9bba80633f27d8458efb16be7b871fb2385b925d6a11d94ffde2f2175df92"
+    },
+    {
+      "path": "assets/brands/jahez.png",
+      "bytes": 5497,
+      "sha256": "c87258db19732add3e2cd9c49d0a9523009e2d1f4f99b6465b789411ad8f5e65"
+    },
+    {
+      "path": "assets/brands/jarir.svg",
+      "bytes": 4084,
+      "sha256": "4971aef522d7ef273c3a9e9691850235237986ddccaee5e7b015e28f4a7eb920"
+    },
+    {
+      "path": "assets/brands/just-samboosa.png",
+      "bytes": 9337,
+      "sha256": "60952e4e50bca0086dc1bda9c656dd1dc8488bbdb05e7d4171b2836048d23a39"
+    },
+    {
+      "path": "assets/brands/kayal.png",
+      "bytes": 8770,
+      "sha256": "0e1e3a84cbcd1d0b9902ac62121ed6ce2bcc1c7dbfc124396d9756259047b5d2"
+    },
+    {
+      "path": "assets/brands/kinza.png",
+      "bytes": 6880,
+      "sha256": "f9d6da34329a13a90504c3e88fb2f353dfa106a62e8e2eecbf4a9a85bd11ca84"
+    },
+    {
+      "path": "assets/brands/light/al-adnan.png",
+      "bytes": 6813,
+      "sha256": "4cb800ddb43f3c3676e3601c7bbbee4e779515635907c6a72d6b7690ba8707ed"
+    },
+    {
+      "path": "assets/brands/light/al-musafir.png",
+      "bytes": 5087,
+      "sha256": "347021c3df54e9642ee3eb3a5a23c72dc4cf9bdf4d9e14de36d2a22957ac2826"
+    },
+    {
+      "path": "assets/brands/light/al-romansia.png",
+      "bytes": 8461,
+      "sha256": "f3661c230796a71fbdd7e2095b6eca4f084a74b2c8ff7b62f4b67ab0a1e98eff"
+    },
+    {
+      "path": "assets/brands/light/aseer-time.png",
+      "bytes": 10459,
+      "sha256": "3f01b2f04555c61c7c3310b0f5bba681b0812810901a8a31f1ebca755d2f0c6e"
+    },
+    {
+      "path": "assets/brands/light/bajah.png",
+      "bytes": 5848,
+      "sha256": "1416e2bb9d2a63ffee3edcb2fa6d1f8a789de4bd2b16f0e6e674c065e97486fd"
+    },
+    {
+      "path": "assets/brands/light/berain.png",
+      "bytes": 9081,
+      "sha256": "c62861dcc30f531c1677fcc77dbb9286a3b196e2a651ce22ad2400ce9e8f12bc"
+    },
+    {
+      "path": "assets/brands/light/cake-house.png",
+      "bytes": 10394,
+      "sha256": "c616b02c7ae0b4ccfd07cb63a9877421c66f0f038a3cd1849b61cbe0a1f51b8d"
+    },
+    {
+      "path": "assets/brands/light/centrepoint.png",
+      "bytes": 8737,
+      "sha256": "7df91070287d90f29a3659fa784cebdc058d192388c8b953bcda14039e7a8276"
+    },
+    {
+      "path": "assets/brands/light/jahez.png",
+      "bytes": 5254,
+      "sha256": "7466396a9ec1f163eb1fd89e71ae8c9da60c654168b98989b7391385aa90c099"
+    },
+    {
+      "path": "assets/brands/light/kinza.png",
+      "bytes": 6410,
+      "sha256": "380e363e55e71459f9dbfcd986592d179384fe26b67850763254f3f31335cc5c"
+    },
+    {
+      "path": "assets/brands/light/mazaaq.png",
+      "bytes": 5978,
+      "sha256": "ccec2d60345b7e5d41743e4f00e398788496470f2bfb0ae75f57d443807b465e"
+    },
+    {
+      "path": "assets/brands/light/pizza-offers.png",
+      "bytes": 11294,
+      "sha256": "dfc5188580a4ea41e4d1f54ebc2083bc3b297fa378a6db37b112084ee875354f"
+    },
+    {
+      "path": "assets/brands/light/saudia.png",
+      "bytes": 11433,
+      "sha256": "f8cbb1a74544d14f8cddcdf9f5e3ba596671c0f92e89397962706b4b5d9e289c"
+    },
+    {
+      "path": "assets/brands/light/takohat.png",
+      "bytes": 12318,
+      "sha256": "4b6d7dd3476968c2ae07a5b52d09957cc59f91b1bda65585b6777ac9c28b18f9"
+    },
+    {
+      "path": "assets/brands/light/vimto.png",
+      "bytes": 6413,
+      "sha256": "6d53e9b89e5e0d448422ef5bcfff921f0d218f2a1745291a1b7b69f98444be95"
+    },
+    {
+      "path": "assets/brands/manifest.json",
+      "bytes": 5983,
+      "sha256": "d688d82d8c1ac81c1fb2d8ba69c14b212aa11aac98516698e6a939c72cdbdd54"
+    },
+    {
+      "path": "assets/brands/marami.png",
+      "bytes": 7956,
+      "sha256": "9ceda06807d21aaa8e2f04ebb2dfb24cb2276f90dddddbdfd80278a30d43af4b"
+    },
+    {
+      "path": "assets/brands/mazaaq.png",
+      "bytes": 5900,
+      "sha256": "42d3650efaec3507a8ba7e19944e5f3a6a5f50b20ac24e3098faf32937a1f74b"
+    },
+    {
+      "path": "assets/brands/national-poultry.png",
+      "bytes": 12160,
+      "sha256": "ff5c4b81d7519c27b4cf0fb2c9323152cd3d8ff1827e20381e595cb562eb8181"
+    },
+    {
+      "path": "assets/brands/notion.png",
+      "bytes": 2286,
+      "sha256": "996c7231e6b5967b1385aacc7c59a7d81a30f6f4b05131f88f2d4191375a15a7"
+    },
+    {
+      "path": "assets/brands/pizza-offers.png",
+      "bytes": 10884,
+      "sha256": "2556bb2fa1f25be70ba0b6ab9bd87dd780914c2c831eba0734c8a2ff7ee9560f"
+    },
+    {
+      "path": "assets/brands/qiddiya.svg",
+      "bytes": 7405,
+      "sha256": "dda27846b8bb5881e708fd6aeecb3e02c4766474b07115d2d3668fc3d8de3cb0"
+    },
+    {
+      "path": "assets/brands/sadia.png",
+      "bytes": 5614,
+      "sha256": "e25a5dd2d4e2256bf416ed5b20d682ee97ca1ea6dbaba7d8b0d94331bd3873ad"
+    },
+    {
+      "path": "assets/brands/saudia.png",
+      "bytes": 10609,
+      "sha256": "99aa963fb49367e7a116003b142c1bc17fa37ce19d719d9fceb2b767b7681dde"
+    },
+    {
+      "path": "assets/brands/shawarmer.png",
+      "bytes": 8319,
+      "sha256": "ca214f62ec859a5d2a59f41f34624b53b364e618d6b8570c4f3ed4b8f828cd11"
+    },
+    {
+      "path": "assets/brands/sultan-fish.png",
+      "bytes": 9747,
+      "sha256": "7133b1e3dba1afee0ebb771d0f2fad348161f15d86b2fbbc1c9ba795623ba9b3"
+    },
+    {
+      "path": "assets/brands/takohat.png",
+      "bytes": 13494,
+      "sha256": "7214d6917f530f13069e2ff619e0dac50d8628bfea9ed91ad414d2526dc1a0f9"
+    },
+    {
+      "path": "assets/brands/tazaj.png",
+      "bytes": 16047,
+      "sha256": "0dbf420b2fd277352caa6ceb779c311e5daf6bb1a87a4318a74f32d416dd7893"
+    },
+    {
+      "path": "assets/brands/vimto.png",
+      "bytes": 5637,
+      "sha256": "de6aca86b8b4bd5b9335cc170fec1183be1e503a410e04dfd71415a90713fb31"
+    },
+    {
+      "path": "assets/css/site.css",
+      "bytes": 44634,
+      "sha256": "6fb4bb429d81a2469c3feb27f4b1e4b0f604459511ee2606013096ef24676cd3"
+    },
+    {
+      "path": "assets/cv/muhammad-almasri-cv.pdf",
+      "bytes": 117502,
+      "sha256": "77a10c63fd1fefb303cd0b83112821200416619ef50f222c6015d4c964e577e8"
+    },
+    {
+      "path": "assets/img/al-adnan-dawali-0-thumb.jpg",
+      "bytes": 65837,
+      "sha256": "f350fa700444d822684f6dcd24d34eb8711127305cd8eb465b56a060659cadf4"
+    },
+    {
+      "path": "assets/img/al-adnan-dawali-0-thumb.webp",
+      "bytes": 45620,
+      "sha256": "99a967204edeb4ea89912f9839ab447dba1e731bdc4be12acababea82e2f9903"
+    },
+    {
+      "path": "assets/img/al-adnan-dawali-0.jpg",
+      "bytes": 315634,
+      "sha256": "98f62ad6673ff619e192dc38ea45fda6c2b4984956b99a0bc5159ffa1443bb69"
+    },
+    {
+      "path": "assets/img/al-adnan-dawali-0.webp",
+      "bytes": 212970,
+      "sha256": "7f9e953444f2c7feb8a55b734e18f33bf97d0b3a6b21139e0d87a999b8400dc8"
+    },
+    {
+      "path": "assets/img/al-musafir-eat-anywhere-0-thumb.jpg",
+      "bytes": 59994,
+      "sha256": "c1c0613a1021bdbfd86f029532ed0824622079679c65b0e67f0c191d54a7b438"
+    },
+    {
+      "path": "assets/img/al-musafir-eat-anywhere-0-thumb.webp",
+      "bytes": 45510,
+      "sha256": "757728522581312ea82b1a0cbf96a0d2598ad6f56d465976c4ff64069ac57332"
+    },
+    {
+      "path": "assets/img/al-musafir-eat-anywhere-0.jpg",
+      "bytes": 336074,
+      "sha256": "4ae0c80c32c83216f493c8efc246985dd58bc3092b8291f8ab17989c5447c7ca"
+    },
+    {
+      "path": "assets/img/al-musafir-eat-anywhere-0.webp",
+      "bytes": 259574,
+      "sha256": "f8086c1d3e2a15aa603efde70515b71ccf8ce901f5a2b442c94074886d73289d"
+    },
+    {
+      "path": "assets/img/al-ulali-for-the-ones-who-matter-0-thumb.jpg",
+      "bytes": 39133,
+      "sha256": "aa3fd269e37599670efcc22b2ad45eca6aebac79460305da4629ece2a9da7669"
+    },
+    {
+      "path": "assets/img/al-ulali-for-the-ones-who-matter-0-thumb.webp",
+      "bytes": 21862,
+      "sha256": "f8ea4e6b07715ac5a2739e27f55972e1e280b208857529a7ff09d9786e7358d6"
+    },
+    {
+      "path": "assets/img/al-ulali-for-the-ones-who-matter-0.jpg",
+      "bytes": 181174,
+      "sha256": "8fd7328fca6a4b7b237df8b9735aca5d7c2775181c2dd2db4955e23aaaad9a77"
+    },
+    {
+      "path": "assets/img/al-ulali-for-the-ones-who-matter-0.webp",
+      "bytes": 89964,
+      "sha256": "31e964a7d23bfad784e51ef007e0de7773d553bbe89f92e201d3a7a2f0c5e61b"
+    },
+    {
+      "path": "assets/img/al-ulali-no-other-taste-0-thumb.jpg",
+      "bytes": 79940,
+      "sha256": "cc357a3de6429add749170c1283d36af0dbd96f08d3a533b14dbcef332c21c0e"
+    },
+    {
+      "path": "assets/img/al-ulali-no-other-taste-0-thumb.webp",
+      "bytes": 52360,
+      "sha256": "cce84bc3d4a0554a28afa3061392a0638b5956c41db9b27e80071fd88489594d"
+    },
+    {
+      "path": "assets/img/al-ulali-no-other-taste-0.jpg",
+      "bytes": 374495,
+      "sha256": "fb35d3263984688616335b5e66763c6a7528f1ff7ecc32418a4826c5b3d02265"
+    },
+    {
+      "path": "assets/img/al-ulali-no-other-taste-0.webp",
+      "bytes": 230146,
+      "sha256": "bd701538d5bd44b2613cd6576e7ad3c8650afae80809bbbf4ff9c777516e2bba"
+    },
+    {
+      "path": "assets/img/al-yawm-goes-with-your-day-0-thumb.jpg",
+      "bytes": 88479,
+      "sha256": "f119eda775bd01f495e01afaec88b197d94df7521d84a62a738addd2e78c60fd"
+    },
+    {
+      "path": "assets/img/al-yawm-goes-with-your-day-0-thumb.webp",
+      "bytes": 57554,
+      "sha256": "f707e55445e82d90d8ba05293f7d31e114b86a5dbfbb32c7df8276c89bf98f4e"
+    },
+    {
+      "path": "assets/img/al-yawm-goes-with-your-day-0.jpg",
+      "bytes": 376639,
+      "sha256": "af1800a6915ab224ea5d8ed06f0bf7068a3e8bbe365c791d85d9a2c1996f9f3d"
+    },
+    {
+      "path": "assets/img/al-yawm-goes-with-your-day-0.webp",
+      "bytes": 216900,
+      "sha256": "cead9cd7a854b9bba26f08e08873c01932e010163a4709d5aff67bc1a118a93d"
+    },
+    {
+      "path": "assets/img/albaik-best-with-us-0-thumb.jpg",
+      "bytes": 30977,
+      "sha256": "e80fde8a6c4d7ab3f388ce05512f5a458c9be21b7fa01e7b77a6555a2753a979"
+    },
+    {
+      "path": "assets/img/albaik-best-with-us-0-thumb.webp",
+      "bytes": 17656,
+      "sha256": "945f84d9a9194d623bca57e7fc8f17e90072e7424551edc1a7b0844673ca7f35"
+    },
+    {
+      "path": "assets/img/albaik-best-with-us-0.jpg",
+      "bytes": 120913,
+      "sha256": "b841b195d3fb693a727f3060a3513e34e7f9467a664603503593bf145211fb21"
+    },
+    {
+      "path": "assets/img/albaik-best-with-us-0.webp",
+      "bytes": 65292,
+      "sha256": "5d778cc85ed7ee3b7dd8c022270b12086a4c24a14c3bb44575071654838a273f"
+    },
+    {
+      "path": "assets/img/albaik-best-with-us-1-thumb.jpg",
+      "bytes": 40119,
+      "sha256": "14529d10316438b782fce9a977a068ffa390c17c0e68ae71fcc9b63c756e3cc7"
+    },
+    {
+      "path": "assets/img/albaik-best-with-us-1-thumb.webp",
+      "bytes": 23586,
+      "sha256": "d121aac3003a2b757d0ecb21417d53c470954c4160f379ba29b2a1742dd1aaee"
+    },
+    {
+      "path": "assets/img/albaik-best-with-us-1.jpg",
+      "bytes": 158247,
+      "sha256": "98816ef731b564097de095dab412da1e74f2fdb82f352fd5564525fd17f469f9"
+    },
+    {
+      "path": "assets/img/albaik-best-with-us-1.webp",
+      "bytes": 90750,
+      "sha256": "5bcdd5362457d806f6db8a1e39c34734c28430ee131afc58cc56733decd3bab8"
+    },
+    {
+      "path": "assets/img/albaik-crispy-addiction-0-thumb.jpg",
+      "bytes": 81186,
+      "sha256": "cb4764ca1b8a6e3c800a0a0fa2014e239ac9c471a5d8288e7f243d09071b6010"
+    },
+    {
+      "path": "assets/img/albaik-crispy-addiction-0-thumb.webp",
+      "bytes": 52234,
+      "sha256": "d3405b932560c5b7d31aab750b5cbb129863aa6d96e7ceb959a7c6a414537fc6"
+    },
+    {
+      "path": "assets/img/albaik-crispy-addiction-0.jpg",
+      "bytes": 378169,
+      "sha256": "facb139681dad5bb3f38d2ce83e83ad1139ee38da62a1511d19771a1f4cd03ce"
+    },
+    {
+      "path": "assets/img/albaik-crispy-addiction-0.webp",
+      "bytes": 229486,
+      "sha256": "a497e5bbc19b1755bf925dc03bb3cd22c75fd0c3bd60b1e3fddf84d5e6691ba4"
+    },
+    {
+      "path": "assets/img/albaik-crispy-chicken-0-thumb.jpg",
+      "bytes": 42361,
+      "sha256": "c2baf7c77cf6707975a61649d7ea90ba5f7e94b9ecc8f03a1b62a77174b8c724"
+    },
+    {
+      "path": "assets/img/albaik-crispy-chicken-0-thumb.webp",
+      "bytes": 24798,
+      "sha256": "94fa5a7be43a947b33a6fc531a59eead3e8da86f8b8036d13a250eda6979bd7f"
+    },
+    {
+      "path": "assets/img/albaik-crispy-chicken-0.jpg",
+      "bytes": 175691,
+      "sha256": "4365c5c6093cb49782fb17891d44a85f444d00e36ba5b47b7501627253fc49ae"
+    },
+    {
+      "path": "assets/img/albaik-crispy-chicken-0.webp",
+      "bytes": 100174,
+      "sha256": "064e84d604e66c12f20c41d0b2b815998edddab241cb7f6ee5af52069e57a653"
+    },
+    {
+      "path": "assets/img/albaik-love-of-the-years-0-thumb.jpg",
+      "bytes": 29892,
+      "sha256": "035c56719a27da7a6cbd1d4afdcda4b0751c71ebe9ec83885c2127b84707f6e9"
+    },
+    {
+      "path": "assets/img/albaik-love-of-the-years-0-thumb.webp",
+      "bytes": 15908,
+      "sha256": "0a6740df9dea1f0d2813a225ad5a304755d6703fbb857fde1eb4314698ab19f2"
+    },
+    {
+      "path": "assets/img/albaik-love-of-the-years-0.jpg",
+      "bytes": 124920,
+      "sha256": "2f7ba385feb56254437c17c1eb0d39c9bfc774dbae202a194797086d6ffdc716"
+    },
+    {
+      "path": "assets/img/albaik-love-of-the-years-0.webp",
+      "bytes": 65184,
+      "sha256": "1cac6c1d74106563e65d2bb8a002878f1faff3c3efbef9dbc30bf7f3b7b8c3ce"
+    },
+    {
+      "path": "assets/img/almarai-all-vitamins-0-thumb.jpg",
+      "bytes": 36907,
+      "sha256": "d58a0022b488209430ed6ecf2ed115e5b95b5b1f3dc6b484d3c9a8241f75083a"
+    },
+    {
+      "path": "assets/img/almarai-all-vitamins-0-thumb.webp",
+      "bytes": 23290,
+      "sha256": "0f7da48087643db646356a1dd7c5cc484388769f8f269344502d7d0716dde653"
+    },
+    {
+      "path": "assets/img/almarai-all-vitamins-0.jpg",
+      "bytes": 154638,
+      "sha256": "0ea85d2cc8c2c9cdc76226973e0bc4b05ddb4cd620150e2cd7951bf2f17104ef"
+    },
+    {
+      "path": "assets/img/almarai-all-vitamins-0.webp",
+      "bytes": 91196,
+      "sha256": "7aed73b72759220db0dfbf95a0893f4de427ad91ae5b1d0720d97a9cef1c755b"
+    },
+    {
+      "path": "assets/img/almarai-chocolate-milk-0-thumb.jpg",
+      "bytes": 56329,
+      "sha256": "dba87aea0a7b4b04164795a606517d23788b7a101bca37b2259e5591be441a03"
+    },
+    {
+      "path": "assets/img/almarai-chocolate-milk-0-thumb.webp",
+      "bytes": 30456,
+      "sha256": "f92c1b1ee404f83de1a632b4964cb822f4ba2aa32736865447bf417e1ef2c968"
+    },
+    {
+      "path": "assets/img/almarai-chocolate-milk-0.jpg",
+      "bytes": 212558,
+      "sha256": "de3ee4892eeb8d067936ec9e6bd3d10908efd40e92f15f71eb0f87a66fd4aae7"
+    },
+    {
+      "path": "assets/img/almarai-chocolate-milk-0.webp",
+      "bytes": 101680,
+      "sha256": "0605d19971961c9f08e93dabab9db90be48b983b29296e27ed40b1c9d11518cd"
+    },
+    {
+      "path": "assets/img/almarai-different-juices-0-thumb.jpg",
+      "bytes": 41664,
+      "sha256": "8670428220646fb9b8efc3db0b636a3da103fb98f27fe460af209014377ff62f"
+    },
+    {
+      "path": "assets/img/almarai-different-juices-0-thumb.webp",
+      "bytes": 27838,
+      "sha256": "d60447759a10a6f03f11c572b20909102ec42173905005dd71de0772ce99b930"
+    },
+    {
+      "path": "assets/img/almarai-different-juices-0.jpg",
+      "bytes": 181621,
+      "sha256": "3bbab8ef508b7388697e4e4c8a642e571eb8eab3ed362b944b670a6bbc04884f"
+    },
+    {
+      "path": "assets/img/almarai-different-juices-0.webp",
+      "bytes": 112974,
+      "sha256": "15cdcd2ce71cdd03f121a7ca42033d64e169c28e59a99dccc7bea8a125f093cb"
+    },
+    {
+      "path": "assets/img/almarai-different-juices-1-thumb.jpg",
+      "bytes": 36481,
+      "sha256": "55daa14e043595c6dc07c650fdee2d27e852ff7e3de5a745dfcfa10aba7b6127"
+    },
+    {
+      "path": "assets/img/almarai-different-juices-1-thumb.webp",
+      "bytes": 23144,
+      "sha256": "f5e072ad2427a28a78c285c83c3158b18059e82a622d1aca3d403d2e71444647"
+    },
+    {
+      "path": "assets/img/almarai-different-juices-1.jpg",
+      "bytes": 151413,
+      "sha256": "a9ee4e49bb9bdc509f2eba44fba8e636360b63bc95472325c750afb8b3025099"
+    },
+    {
+      "path": "assets/img/almarai-different-juices-1.webp",
+      "bytes": 91112,
+      "sha256": "ecb3d3ea264acee5067f3875928363f097806ec464f32d2eaedaa8215101e8a2"
+    },
+    {
+      "path": "assets/img/almarai-irresistible-taste-0-thumb.jpg",
+      "bytes": 68896,
+      "sha256": "75178137e6420753c0b9bcc83142dd1bf5508f232e23d0a92a137920a179d784"
+    },
+    {
+      "path": "assets/img/almarai-irresistible-taste-0-thumb.webp",
+      "bytes": 40382,
+      "sha256": "d9716cae1cd2e89eb549aeea4ebb913ab1a2f3608564afd8cd7dcef482248d06"
+    },
+    {
+      "path": "assets/img/almarai-irresistible-taste-0.jpg",
+      "bytes": 303621,
+      "sha256": "de7e28fca328a5f50a967c8a8e3488fc51592df1aa89b393b7c3a7d0d92fef96"
+    },
+    {
+      "path": "assets/img/almarai-irresistible-taste-0.webp",
+      "bytes": 165016,
+      "sha256": "bb11b71b651f7dbe6700c6f028daa96654094f5ce07312f9a572052e115c42e9"
+    },
+    {
+      "path": "assets/img/almarai-labneh-heart-0-thumb.jpg",
+      "bytes": 42132,
+      "sha256": "b18c2e3123796d3ed506749893052bbc145cb7ed951ec4d48cf16c761b4146bd"
+    },
+    {
+      "path": "assets/img/almarai-labneh-heart-0-thumb.webp",
+      "bytes": 20132,
+      "sha256": "fb538dac85bcf41e34466b44561d60bd845271edf7931e09df93a9df434d377a"
+    },
+    {
+      "path": "assets/img/almarai-labneh-heart-0.jpg",
+      "bytes": 182135,
+      "sha256": "17d689569b87d2f257dedd3ea3f2c1a53918154b63e1960871ec89d93c9ab1b9"
+    },
+    {
+      "path": "assets/img/almarai-labneh-heart-0.webp",
+      "bytes": 78140,
+      "sha256": "0cd1d76db67f2fa6f24c7ce4f86a6b7d87ace11c0e69225466aa44f3ef4c2f2f"
+    },
+    {
+      "path": "assets/img/almarai-labneh-worries-0-thumb.jpg",
+      "bytes": 28523,
+      "sha256": "f2436cca3eea9150426f978fa7f781f6712d80dddff90ffb8d5ff84e749c3087"
+    },
+    {
+      "path": "assets/img/almarai-labneh-worries-0-thumb.webp",
+      "bytes": 12580,
+      "sha256": "82f6ea4becfbc7d2c1be3d66600ef56d7830ffb632a9fa0cd87b91664aad1e71"
+    },
+    {
+      "path": "assets/img/almarai-labneh-worries-0.jpg",
+      "bytes": 103062,
+      "sha256": "f524343828e8a7255545fb60b6b864052bea44b2772b5a533a97f9665ccd0884"
+    },
+    {
+      "path": "assets/img/almarai-labneh-worries-0.webp",
+      "bytes": 43724,
+      "sha256": "2baf9fea49e757c37289dd01aa91dbb8e961a3dc44210c060654a2a850ac7194"
+    },
+    {
+      "path": "assets/img/almarai-mood-car-0-thumb.jpg",
+      "bytes": 49933,
+      "sha256": "c2c28f048647d0bdfe2add7979d507fee94f1e082e6cf590d3e3ade83f895e6e"
+    },
+    {
+      "path": "assets/img/almarai-mood-car-0-thumb.webp",
+      "bytes": 34624,
+      "sha256": "f742b7b9e39c623faa61abc1ecbbaefdf6455650b4f64c34c930d907fb4be0b9"
+    },
+    {
+      "path": "assets/img/almarai-mood-car-0.jpg",
+      "bytes": 220653,
+      "sha256": "b6d85f699e49bd362c176c4ff9f32a99638bc018b221e5b66a3cce9de865306a"
+    },
+    {
+      "path": "assets/img/almarai-mood-car-0.webp",
+      "bytes": 141092,
+      "sha256": "c9d6bc4c68193cc11d466e06ad073518059cfaa46fed9608894f55a6289c5736"
+    },
+    {
+      "path": "assets/img/almarai-ramadan-kareem-0-thumb.jpg",
+      "bytes": 34113,
+      "sha256": "204b6b2956bcf33d25b4afad12d34c4fdda6d4d8e81b4e2f230265b6b7ec1d42"
+    },
+    {
+      "path": "assets/img/almarai-ramadan-kareem-0-thumb.webp",
+      "bytes": 18316,
+      "sha256": "42ceecd75774bb77471641e8f715bef893491bb01820c660e5f2de3a69500802"
+    },
+    {
+      "path": "assets/img/almarai-ramadan-kareem-0.jpg",
+      "bytes": 135942,
+      "sha256": "44a8aa3444ebd202fe56ad4cf8afaca9be94f1c9861e0d0b1808b2b28cef398e"
+    },
+    {
+      "path": "assets/img/almarai-ramadan-kareem-0.webp",
+      "bytes": 67792,
+      "sha256": "b4dec56a23d2dc5f445104da67951a12079d832280c299ec153e412d12739083"
+    },
+    {
+      "path": "assets/img/almarai-real-watermelon-0-thumb.jpg",
+      "bytes": 53751,
+      "sha256": "32f1316ec485fef6cd93c5dd8ad4e59db1acc14dafac549189bce89d460befcd"
+    },
+    {
+      "path": "assets/img/almarai-real-watermelon-0-thumb.webp",
+      "bytes": 34228,
+      "sha256": "ee951ea29ac94805aa426ca5924bc5224d7fb0c509911a0208aae22b6b7c72b4"
+    },
+    {
+      "path": "assets/img/almarai-real-watermelon-0.jpg",
+      "bytes": 251813,
+      "sha256": "e56138fe5430b8c93b6cf67e4b461155953713378ee4589ecce9d47c29006167"
+    },
+    {
+      "path": "assets/img/almarai-real-watermelon-0.webp",
+      "bytes": 154778,
+      "sha256": "47a5cbd9f78e573eea15845cb2792e8d057cba37826d48ac486993b46e315581"
+    },
+    {
+      "path": "assets/img/almarai-respectable-laban-0-thumb.jpg",
+      "bytes": 31403,
+      "sha256": "3076d5f58e9859dbe8e700eabcce55e7dbd3d182f9ceb09812d993b9767b0c93"
+    },
+    {
+      "path": "assets/img/almarai-respectable-laban-0-thumb.webp",
+      "bytes": 16278,
+      "sha256": "0790d7a93cd18ebf5c8f9f9c3d4ee4a4b360929a11d7cba1c455a2a8ab4f2eeb"
+    },
+    {
+      "path": "assets/img/almarai-respectable-laban-0.jpg",
+      "bytes": 113691,
+      "sha256": "11c2762e537afd0ae2fb7305f14ba8dc92045769d75fd39b50ec332bdfd69ba2"
+    },
+    {
+      "path": "assets/img/almarai-respectable-laban-0.webp",
+      "bytes": 54782,
+      "sha256": "07d0a7177b99cfd6d7338f3bbf2e6702e612f391786832dd7e8d92f260e80e36"
+    },
+    {
+      "path": "assets/img/almarai-royal-hummus-0-thumb.jpg",
+      "bytes": 45382,
+      "sha256": "69c0d78042a234428d5f2b916395ed3eca13f19a0577ad01b3bc30f51202aa2a"
+    },
+    {
+      "path": "assets/img/almarai-royal-hummus-0-thumb.webp",
+      "bytes": 29908,
+      "sha256": "64f20086b86e9c17c3ff8dbcc5e55f72a1b7d80b302932e93eafbf61e553d965"
+    },
+    {
+      "path": "assets/img/almarai-royal-hummus-0.jpg",
+      "bytes": 215679,
+      "sha256": "7d044e85badb65dbb72d95af23d724f277e4c56626a6ae5a33a8d7c22176991a"
+    },
+    {
+      "path": "assets/img/almarai-royal-hummus-0.webp",
+      "bytes": 128152,
+      "sha256": "83580678e544fb97db8062720b502d6caecc9f85baa02be8dbcc5e5f7f38e590"
+    },
+    {
+      "path": "assets/img/almarai-strawberry-milk-0-thumb.jpg",
+      "bytes": 40210,
+      "sha256": "7431cf3ebd02cc2e73ccde979e323918abf251c4e15788f09c4a83cacc919984"
+    },
+    {
+      "path": "assets/img/almarai-strawberry-milk-0-thumb.webp",
+      "bytes": 25280,
+      "sha256": "8f5ac2292bc34659040fcd2abcd1edfd2e4d0873cf0c4f9890d7024c45084772"
+    },
+    {
+      "path": "assets/img/almarai-strawberry-milk-0.jpg",
+      "bytes": 167672,
+      "sha256": "75898e9a5cbc8e77a11fca49f0fc15a2939d5e808ed16b5ff91014bab24687d1"
+    },
+    {
+      "path": "assets/img/almarai-strawberry-milk-0.webp",
+      "bytes": 98518,
+      "sha256": "70796b449e18a5dffdd1261dc74acacf7d504a388550ba7ef2e4b7702f9745ea"
+    },
+    {
+      "path": "assets/img/almarai-strawberry-milk-1-thumb.jpg",
+      "bytes": 30111,
+      "sha256": "78b0a90e1c5ee0dcd1cd5dc95b59c30c29405e675cfefe0d05c1ef08a7269082"
+    },
+    {
+      "path": "assets/img/almarai-strawberry-milk-1-thumb.webp",
+      "bytes": 18176,
+      "sha256": "fe21f81caea749ecfa0e922316ab41677825cff3f7cbf72e15ee8df32fe48c02"
+    },
+    {
+      "path": "assets/img/almarai-strawberry-milk-1.jpg",
+      "bytes": 120022,
+      "sha256": "0163eb7a599f70ee0dc25046427b6b4878443788269074268c16ee911ceb68f9"
+    },
+    {
+      "path": "assets/img/almarai-strawberry-milk-1.webp",
+      "bytes": 68410,
+      "sha256": "5f7700f1e8ca70c96373780c3149a08cf5405094f2d34639feffaba02050ea05"
+    },
+    {
+      "path": "assets/img/aseer-time-flavour-0-thumb.jpg",
+      "bytes": 29548,
+      "sha256": "0684bb0f57cd88150d4545b9dda2d2f0dac1a80fa80a47afb73ff74e8c97c996"
+    },
+    {
+      "path": "assets/img/aseer-time-flavour-0-thumb.webp",
+      "bytes": 17078,
+      "sha256": "13f154d09cb0a8b15493d70a12e2ee4719099cec3a267d5dcb7c042dad8608f0"
+    },
+    {
+      "path": "assets/img/aseer-time-flavour-0.jpg",
+      "bytes": 122832,
+      "sha256": "7bcad5e211747c7688566e8b7a19a6a9187280e0df9af70e077081e1fe1622a7"
+    },
+    {
+      "path": "assets/img/aseer-time-flavour-0.webp",
+      "bytes": 68076,
+      "sha256": "e5579048a97f6d7784c98c311ef9ff408659c74d1a989ffc539783119df3ac8b"
+    },
+    {
+      "path": "assets/img/aseer-time-indulge-0-thumb.jpg",
+      "bytes": 65568,
+      "sha256": "8e8919bd4d616c1672359eceed7728c5193200f5bfb05d552952e3b4ea79beef"
+    },
+    {
+      "path": "assets/img/aseer-time-indulge-0-thumb.webp",
+      "bytes": 44372,
+      "sha256": "08c1502ec3c6201b3e4bd61493d98f8d0312b79eb396398bbd398515858fe26d"
+    },
+    {
+      "path": "assets/img/aseer-time-indulge-0.jpg",
+      "bytes": 305716,
+      "sha256": "eb0217bcf89494b0aab42589766c4a023c39440fbf26a9f2024592612abb1900"
+    },
+    {
+      "path": "assets/img/aseer-time-indulge-0.webp",
+      "bytes": 193376,
+      "sha256": "615738746389b362a5de02857db7032e86f32c1d2ce83afb636df023a57ea625"
+    },
+    {
+      "path": "assets/img/aseer-time-real-refresh-0-thumb.jpg",
+      "bytes": 51548,
+      "sha256": "12c39f8ee37383f7df6a4b8808188552f54d1fb085a3418690f0be75b847c088"
+    },
+    {
+      "path": "assets/img/aseer-time-real-refresh-0-thumb.webp",
+      "bytes": 29604,
+      "sha256": "286ad57e8ad9db4205386e633be82ed3066946c2a4b6c04c24160c624d3f7374"
+    },
+    {
+      "path": "assets/img/aseer-time-real-refresh-0.jpg",
+      "bytes": 215454,
+      "sha256": "dac1268e840986137896f628eca7e029530e04a633adb4d853b6f0b1537f5c66"
+    },
+    {
+      "path": "assets/img/aseer-time-real-refresh-0.webp",
+      "bytes": 110000,
+      "sha256": "6def1e837eec2b55a39f50b2a011f1617cab0fce97a8ce46b6660018f2e6988f"
+    },
+    {
+      "path": "assets/img/bajah-coffee-day-0-thumb.jpg",
+      "bytes": 48541,
+      "sha256": "26cf8317937169fc6dc73efa77e3545cc7da908eb3b352c3137149ad4c81a989"
+    },
+    {
+      "path": "assets/img/bajah-coffee-day-0-thumb.webp",
+      "bytes": 25900,
+      "sha256": "88991979b8434be23466cd21107b49fa42046a3af9b8ee07e5b1cbdf2422e5a8"
+    },
+    {
+      "path": "assets/img/bajah-coffee-day-0.jpg",
+      "bytes": 193200,
+      "sha256": "45f1473e7fdbd49e81806ebfff737b72da97dc40ba209623924801251f949aaa"
+    },
+    {
+      "path": "assets/img/bajah-coffee-day-0.webp",
+      "bytes": 91128,
+      "sha256": "fd6c2c7e60e2837d120a2dcf8f91e4a0be38fcba88a5b7334f616e6fae6f5224"
+    },
+    {
+      "path": "assets/img/bajah-you-deserve-the-best-0-thumb.jpg",
+      "bytes": 31885,
+      "sha256": "27e3e9eb0abfa5dd5274c8a78e4b3b57f7bfbdac5589ec50d157d7fec87f0e90"
+    },
+    {
+      "path": "assets/img/bajah-you-deserve-the-best-0-thumb.webp",
+      "bytes": 16534,
+      "sha256": "97286733942a427beae4f0eb838f97647e4f471ccc7993ef2025400ce7086f35"
+    },
+    {
+      "path": "assets/img/bajah-you-deserve-the-best-0.jpg",
+      "bytes": 162115,
+      "sha256": "11e1700049eec7c5d8ba098634359659a5fa6abd6e25d58d8ed42a9fee80cfae"
+    },
+    {
+      "path": "assets/img/bajah-you-deserve-the-best-0.webp",
+      "bytes": 76716,
+      "sha256": "3a24c1279ee0f5282de88993bd30d6c492f34729d55d73695f90aa0cf0741b81"
+    },
+    {
+      "path": "assets/img/barns-since-1992-0-thumb.jpg",
+      "bytes": 54676,
+      "sha256": "8fd881d70a2fe5379d2097d46bff0e10b54f140789925e0f4758d233824ec255"
+    },
+    {
+      "path": "assets/img/barns-since-1992-0-thumb.webp",
+      "bytes": 27968,
+      "sha256": "b25f96a14f22b4138ea7df1d79c8f9b0b61976ce315484ea2859b8c68a72f5fb"
+    },
+    {
+      "path": "assets/img/barns-since-1992-0.jpg",
+      "bytes": 147786,
+      "sha256": "1c635755c24fe798f6f0ff735d47c028f4b794b358a7584c91cbc472e56ad826"
+    },
+    {
+      "path": "assets/img/barns-since-1992-0.webp",
+      "bytes": 67626,
+      "sha256": "76cc660b74fdc58b24c356c2de2c95b768fbc7b8aea74812df71f352c7cefebc"
+    },
+    {
+      "path": "assets/img/berain-ice-water-0-thumb.jpg",
+      "bytes": 62841,
+      "sha256": "02020bdb8ef96efb4645d4865ddbdcd8ccef991f7b07c33d0c90a53aa65e0586"
+    },
+    {
+      "path": "assets/img/berain-ice-water-0-thumb.webp",
+      "bytes": 38772,
+      "sha256": "72ecc66ebe4cb7e676c166d74229cc078316a8613574c3941f72742589b0833e"
+    },
+    {
+      "path": "assets/img/berain-ice-water-0.jpg",
+      "bytes": 272100,
+      "sha256": "238a2c1b6ac3b6446ddc4e06c2bab06ad291d032ca7bfc4288e04f40cb8888a8"
+    },
+    {
+      "path": "assets/img/berain-ice-water-0.webp",
+      "bytes": 159712,
+      "sha256": "46f2a351ffb031aad949b709b548c668d69d9e20c4853cbabc350d036b021227"
+    },
+    {
+      "path": "assets/img/burger-mish-best-in-world-0-thumb.jpg",
+      "bytes": 63770,
+      "sha256": "c8f38198d6e7109749a961000c1916d31cfddea4b3cf47e63733217e9d6c0e89"
+    },
+    {
+      "path": "assets/img/burger-mish-best-in-world-0-thumb.webp",
+      "bytes": 40884,
+      "sha256": "d0d585178077fcd9bde9e75c5d16a4ed1d257dc4054b2ce56bd29b07ccc9b58e"
+    },
+    {
+      "path": "assets/img/burger-mish-best-in-world-0.jpg",
+      "bytes": 304992,
+      "sha256": "a024f5aa47ee3c3674210c42efe4cb22c2b636d91d0f99ecb84d056fc9332f22"
+    },
+    {
+      "path": "assets/img/burger-mish-best-in-world-0.webp",
+      "bytes": 195836,
+      "sha256": "ac99269b2277d5729ca6b4846e16b8a456c63777aff5a3c416b7bee82ca9322c"
+    },
+    {
+      "path": "assets/img/centrepoint-travel-bag-0-thumb.jpg",
+      "bytes": 25743,
+      "sha256": "621f9724313d6304dfded5f7b846108883ae55ea64f9f6e3787bab6aee61ea30"
+    },
+    {
+      "path": "assets/img/centrepoint-travel-bag-0-thumb.webp",
+      "bytes": 12410,
+      "sha256": "223837c8c7377ff94111696eec47a2b21c091551872d112327ee150d087b01e2"
+    },
+    {
+      "path": "assets/img/centrepoint-travel-bag-0.jpg",
+      "bytes": 122203,
+      "sha256": "9a1b15d3d9ba076f581876179a6ce2b65447a53faeb0400a3378ad28ab042178"
+    },
+    {
+      "path": "assets/img/centrepoint-travel-bag-0.webp",
+      "bytes": 65742,
+      "sha256": "770d9fa357ad23ce6396ee22f9eb1c3664e581ee0e8c672d91985a050013672b"
+    },
+    {
+      "path": "assets/img/concept-hummus-0-thumb.jpg",
+      "bytes": 70977,
+      "sha256": "8abb81173ac3c2d0191180450276a7c5d4f2663cec302fedc9abdb6e83a1612d"
+    },
+    {
+      "path": "assets/img/concept-hummus-0-thumb.webp",
+      "bytes": 44796,
+      "sha256": "5ab8f14e7381fbae295a5d2c3cf344092110a7d9954dbc5edd6e444a1fed36c1"
+    },
+    {
+      "path": "assets/img/concept-hummus-0.jpg",
+      "bytes": 152588,
+      "sha256": "5b15a0385b4dad9ded282a702d082ef743d7ae47a384c98b4b699a69197feefa"
+    },
+    {
+      "path": "assets/img/concept-hummus-0.webp",
+      "bytes": 94370,
+      "sha256": "17b270b2c38747b2e5edbd5c2aa36568e5282cb1cfd82c054680277e8c46f7f4"
+    },
+    {
+      "path": "assets/img/concept-perfume-0-thumb.jpg",
+      "bytes": 71647,
+      "sha256": "e65018e90deee5733f61f48041335b16437fb5b2e2eb70fe751da20b7d7cd8cf"
+    },
+    {
+      "path": "assets/img/concept-perfume-0-thumb.webp",
+      "bytes": 42620,
+      "sha256": "6688e900518f04844d1714ea319e91b618561c598c6cbc042560d37b05bfc2fe"
+    },
+    {
+      "path": "assets/img/concept-perfume-0.jpg",
+      "bytes": 145330,
+      "sha256": "6e60441ef6f3232583bca6feb3d78d664f1248aebe0f95f3f76763d7cf683b58"
+    },
+    {
+      "path": "assets/img/concept-perfume-0.webp",
+      "bytes": 81062,
+      "sha256": "52232d32efbdfb0c33d5f8fbde35c16e879b3d72ad8f25028645a5205f90fc2e"
+    },
+    {
+      "path": "assets/img/country-cornflakes-protein-0-thumb.jpg",
+      "bytes": 81849,
+      "sha256": "2fcc878e1fc14e7340d2161b53b44c7c36a28603f1d891fb6d0da95759e71dcd"
+    },
+    {
+      "path": "assets/img/country-cornflakes-protein-0-thumb.webp",
+      "bytes": 53552,
+      "sha256": "c7c2cf9cbe9660ab62f9e580039be5447638c620746f086a4680a950d9e4b35e"
+    },
+    {
+      "path": "assets/img/country-cornflakes-protein-0.jpg",
+      "bytes": 360552,
+      "sha256": "ffc27fc751b174b0706c50302528f5c140df97f03dd95fd85dcbbd14f014554e"
+    },
+    {
+      "path": "assets/img/country-cornflakes-protein-0.webp",
+      "bytes": 205862,
+      "sha256": "7433622871464d40810bd514a25a9e02ab5ab955a879b2dbb866898c29072de7"
+    },
+    {
+      "path": "assets/img/dubai-enjoy-the-vibe-0-thumb.jpg",
+      "bytes": 90999,
+      "sha256": "95d738f2fd96a333bfc629c31f4f4f14f3945a062d1b5d3c1eab75e601b40ae9"
+    },
+    {
+      "path": "assets/img/dubai-enjoy-the-vibe-0-thumb.webp",
+      "bytes": 62338,
+      "sha256": "9f7e0b3787dc6dbda0de9b52b9459496277d09b034d989420bd5eaf061c66915"
+    },
+    {
+      "path": "assets/img/dubai-enjoy-the-vibe-0.jpg",
+      "bytes": 508445,
+      "sha256": "13381451a5cdd5ce27a500158ca48307c7c3b2123d6f2f7d13a009e09aba1279"
+    },
+    {
+      "path": "assets/img/dubai-enjoy-the-vibe-0.webp",
+      "bytes": 358556,
+      "sha256": "54e83ffe89bd020a87941558e9b9ce75173216cc83443b4c3c573fde7331c994"
+    },
+    {
+      "path": "assets/img/dubai-present-meets-future-0-thumb.jpg",
+      "bytes": 25014,
+      "sha256": "9263fb780b27cebe81f0a454ffc6e0e3c355d4c557d35933cb9bd06364467d97"
+    },
+    {
+      "path": "assets/img/dubai-present-meets-future-0-thumb.webp",
+      "bytes": 15956,
+      "sha256": "5bddbdb1bf538239b6b0a531af944d18f9298801599c0c66c1215d90d621a89a"
+    },
+    {
+      "path": "assets/img/dubai-present-meets-future-0.jpg",
+      "bytes": 107051,
+      "sha256": "c496498719b6203e03562c84bfc41938b0eb4d4b76ad91bb74813eceda47ec30"
+    },
+    {
+      "path": "assets/img/dubai-present-meets-future-0.webp",
+      "bytes": 69200,
+      "sha256": "ddc039b8cf758d85b5cefabe828da8c259e80be9e20042bca94e70e9bb56e63d"
+    },
+    {
+      "path": "assets/img/falafel-burak-done-right-0-thumb.jpg",
+      "bytes": 40809,
+      "sha256": "2c7393b14ef7a43f8418e8093ec763bcb5392f9d56781ac89f4d80c2cfc35099"
+    },
+    {
+      "path": "assets/img/falafel-burak-done-right-0-thumb.webp",
+      "bytes": 29994,
+      "sha256": "9dae07494bb8fb1c720da825b3d2149ee8699c945f54348ae3bf57e32c06872b"
+    },
+    {
+      "path": "assets/img/falafel-burak-done-right-0.jpg",
+      "bytes": 185563,
+      "sha256": "098c8df7cf8ede7211be41d05494df9324f91f9a303318b0728432cd6dda5d6c"
+    },
+    {
+      "path": "assets/img/falafel-burak-done-right-0.webp",
+      "bytes": 132298,
+      "sha256": "8b18a715505023446674d7ae381957746f9d9293d8e7f06a5e98ca55cd7dd0d9"
+    },
+    {
+      "path": "assets/img/falafel-burak-done-right-1-thumb.jpg",
+      "bytes": 31837,
+      "sha256": "d14d771a7a306fad832e6d6b96db9634165a03eb7de5f55656ceb3963275d511"
+    },
+    {
+      "path": "assets/img/falafel-burak-done-right-1-thumb.webp",
+      "bytes": 20662,
+      "sha256": "ecaf999a37b4b7754f4c965ec46d16bedfc4064eded6686c02cada7610ca77b5"
+    },
+    {
+      "path": "assets/img/falafel-burak-done-right-1.jpg",
+      "bytes": 138366,
+      "sha256": "bb1ff5d1651eb155596ee62ecedd8d9aa0ce08d48232f33349b3b74a6e516d88"
+    },
+    {
+      "path": "assets/img/falafel-burak-done-right-1.webp",
+      "bytes": 85994,
+      "sha256": "ce78e904ec4dddd32ad2728d5bfc757ea640d681551e8bba34dc461acddfac96"
+    },
+    {
+      "path": "assets/img/ful-wazir-exceptional-0-thumb.jpg",
+      "bytes": 40074,
+      "sha256": "5f1313ee2371f59fefb3fbd746e472bcd4cc9871f1387a9fd58b19d29113d602"
+    },
+    {
+      "path": "assets/img/ful-wazir-exceptional-0-thumb.webp",
+      "bytes": 23364,
+      "sha256": "213f18a8211361789e864215bffc5e3b955a047ece4c7b40d444d8e7e20641f3"
+    },
+    {
+      "path": "assets/img/ful-wazir-exceptional-0.jpg",
+      "bytes": 178529,
+      "sha256": "dacaf0c89d632a910a51de6a892d0428b485ef8e529191e3adced61274e151fd"
+    },
+    {
+      "path": "assets/img/ful-wazir-exceptional-0.webp",
+      "bytes": 103772,
+      "sha256": "3375b5e9e8b9c4dba15f56dd35022cdf9f5dca8fb24c8b2a0422517303316767"
+    },
+    {
+      "path": "assets/img/gofood-at-your-door-0-thumb.jpg",
+      "bytes": 45390,
+      "sha256": "45e22b93135c449e2480a57c3e6f64d9ccd7eb74e922b0fb9e6f68ff54f93a0f"
+    },
+    {
+      "path": "assets/img/gofood-at-your-door-0-thumb.webp",
+      "bytes": 25270,
+      "sha256": "bc8b2bc8ef651ebf8423581bb465aad3f7b4fa4914bb6356b2afbfd0fbbf1d16"
+    },
+    {
+      "path": "assets/img/gofood-at-your-door-0.jpg",
+      "bytes": 223095,
+      "sha256": "f6d490a14dcd3cfd39df7e018ce20a693c657da6c7bf3b492b0f56ac688d957b"
+    },
+    {
+      "path": "assets/img/gofood-at-your-door-0.webp",
+      "bytes": 124608,
+      "sha256": "f8ed12d83b0ddd458cf3446b373ee0a4b9a5bc01174d63227e9cda909feccbc5"
+    },
+    {
+      "path": "assets/img/hungerstation-legendary-speed-0-thumb.jpg",
+      "bytes": 27796,
+      "sha256": "1c22afe1eace18c783fd624e93bc7627d1c8768c660a1c0b34576570a844ec85"
+    },
+    {
+      "path": "assets/img/hungerstation-legendary-speed-0-thumb.webp",
+      "bytes": 14806,
+      "sha256": "32c7195a3a7b1449f3b37724aabcd8f92b4703cb4e0afe7c27e7db22e7b485a1"
+    },
+    {
+      "path": "assets/img/hungerstation-legendary-speed-0.jpg",
+      "bytes": 123252,
+      "sha256": "1d7f36ff3903b201cc29e6a746bb0c4e35721b5e3926d1696ca3459eae4fd20c"
+    },
+    {
+      "path": "assets/img/hungerstation-legendary-speed-0.webp",
+      "bytes": 62380,
+      "sha256": "c7d4d7dcd73425b8788acad1cfd2347df1ee439d1f2f40da73e4ccc50d3e1d97"
+    },
+    {
+      "path": "assets/img/indomie-other-world-0-thumb.jpg",
+      "bytes": 82806,
+      "sha256": "248b4c3ae53969f0714ec5552291ec93ca29d4d580b5f323cc45901c52d84bff"
+    },
+    {
+      "path": "assets/img/indomie-other-world-0-thumb.webp",
+      "bytes": 55878,
+      "sha256": "eee2e3de427e58f3e09cca21d78ff2a2b8cf153ebc036199c89e306e40793de2"
+    },
+    {
+      "path": "assets/img/indomie-other-world-0.jpg",
+      "bytes": 379024,
+      "sha256": "8724ca649972fa5d187a3ec8842c29c860315738dcf60a5da01a489f2abca2a6"
+    },
+    {
+      "path": "assets/img/indomie-other-world-0.webp",
+      "bytes": 231270,
+      "sha256": "3d314560781cfd57ce3ada85b94c1a188fd1b3a0ba4f87a7ab5c24caa238fb0b"
+    },
+    {
+      "path": "assets/img/jahez-delivery-flies-0-thumb.jpg",
+      "bytes": 56656,
+      "sha256": "058d4a8c9eb0365cb150a13ca91c68920a95cdb8daff31130b87a98eb9b0c321"
+    },
+    {
+      "path": "assets/img/jahez-delivery-flies-0-thumb.webp",
+      "bytes": 38386,
+      "sha256": "9ed05ba87ca31f05af0d9b949a8172fec972e961d79445bf38b74ec25147fe90"
+    },
+    {
+      "path": "assets/img/jahez-delivery-flies-0.jpg",
+      "bytes": 294782,
+      "sha256": "5088b079ec621427b99e211af89db93c3e8df8cffdecbbf8595b5b9054095c75"
+    },
+    {
+      "path": "assets/img/jahez-delivery-flies-0.webp",
+      "bytes": 191000,
+      "sha256": "fce98593f375fc98a4fc1b16cd1de9725847cd72a71913fd3688dca6b7a72ae0"
+    },
+    {
+      "path": "assets/img/jahez-delivery-flies-1-thumb.jpg",
+      "bytes": 53299,
+      "sha256": "fe79bb5d8fd9452e11f011337ae27a931b6d1b3a2b788bc619098a8bc0d3e2e6"
+    },
+    {
+      "path": "assets/img/jahez-delivery-flies-1-thumb.webp",
+      "bytes": 35784,
+      "sha256": "06c65a293d5d4cea1fdea97a5abf3aca1f3af07d911e628eff3bb34503097556"
+    },
+    {
+      "path": "assets/img/jahez-delivery-flies-1.jpg",
+      "bytes": 280047,
+      "sha256": "85b564f2e17b95d09a4ca8296897b38f9a199a98db5d809101e006ce9efb6331"
+    },
+    {
+      "path": "assets/img/jahez-delivery-flies-1.webp",
+      "bytes": 175546,
+      "sha256": "b97486fa9d7e371bd96fd6f91f8aa6a276c420a22747fb4c6452ed25fea95bdf"
+    },
+    {
+      "path": "assets/img/jahez-hunger-cant-wait-0-thumb.jpg",
+      "bytes": 41642,
+      "sha256": "bb20b7be97455acccebf986b02ddb17d50f71eb5cade651cc58da4b435a72f93"
+    },
+    {
+      "path": "assets/img/jahez-hunger-cant-wait-0-thumb.webp",
+      "bytes": 23786,
+      "sha256": "0e9cb795f74b3f5318aee606b7ccd79b82b42a2f712f3ab5f2ff8faf1425cba0"
+    },
+    {
+      "path": "assets/img/jahez-hunger-cant-wait-0.jpg",
+      "bytes": 193451,
+      "sha256": "23c4c2689d617492a7a8e6ac17b7228ceae4cc4453220644ae4290d2f6aaad4d"
+    },
+    {
+      "path": "assets/img/jahez-hunger-cant-wait-0.webp",
+      "bytes": 107456,
+      "sha256": "92916067310fd972b86312bace98be5a3d92ae93c1d8a45b9321cffaa6aa7266"
+    },
+    {
+      "path": "assets/img/jahez-pizza-feast-0-thumb.jpg",
+      "bytes": 97739,
+      "sha256": "ffb632db017c28f834a4e413bcb4548db7e07853967cef9e4423f0c9798c79dc"
+    },
+    {
+      "path": "assets/img/jahez-pizza-feast-0-thumb.webp",
+      "bytes": 69082,
+      "sha256": "ad8ff917452e7c5b03b3bb2494aa5776127bf3061ea61d507ab5bbeaf4840265"
+    },
+    {
+      "path": "assets/img/jahez-pizza-feast-0.jpg",
+      "bytes": 460110,
+      "sha256": "d47133b0d1e2f08ebfe2a12c730488c4c6ea16053a8b124ff76925e46ba0fa88"
+    },
+    {
+      "path": "assets/img/jahez-pizza-feast-0.webp",
+      "bytes": 295004,
+      "sha256": "18e3aee72f891dfe0840e32dfb8df1f2c87bfc97ced76865fe90dad0eabb4905"
+    },
+    {
+      "path": "assets/img/jarir-best-devices-0-thumb.jpg",
+      "bytes": 23857,
+      "sha256": "3a6a48452bc5431d38f87e49335e3b423afe1e4f420b516eeb643c4f99dae470"
+    },
+    {
+      "path": "assets/img/jarir-best-devices-0-thumb.webp",
+      "bytes": 12510,
+      "sha256": "fd19aa2e88f29998efa19cbd44ff56fda3284c95b311be71540ea8dce8f01e51"
+    },
+    {
+      "path": "assets/img/jarir-best-devices-0.jpg",
+      "bytes": 88043,
+      "sha256": "c668fa390f9eaa36623d584ea4b62659e49d2ab92975ea403b9191a93880556a"
+    },
+    {
+      "path": "assets/img/jarir-best-devices-0.webp",
+      "bytes": 42306,
+      "sha256": "0345d9b5e62cb49860196511aead2863e430fcec9a74bb06c49aae6832b99595"
+    },
+    {
+      "path": "assets/img/jarir-best-devices-1-thumb.jpg",
+      "bytes": 21467,
+      "sha256": "04cc1bf292147b81c7de7e5b26b009b6c3e129e3d942f002ec9374ee8033b5aa"
+    },
+    {
+      "path": "assets/img/jarir-best-devices-1-thumb.webp",
+      "bytes": 10854,
+      "sha256": "1cb64968098006350750f872d528ec31be6f6d56e24bf29fe26fa0d7c89f5005"
+    },
+    {
+      "path": "assets/img/jarir-best-devices-1.jpg",
+      "bytes": 76714,
+      "sha256": "a841e5f10dcdeccea8cfe2fa7a92046a8eed41a45460f3503b8a321603d786bc"
+    },
+    {
+      "path": "assets/img/jarir-best-devices-1.webp",
+      "bytes": 33818,
+      "sha256": "6607c3cbefcd22db25a8ec0edf8429e727921d8aea76232296272960a9905762"
+    },
+    {
+      "path": "assets/img/jarir-cook-in-comfort-0-thumb.jpg",
+      "bytes": 21174,
+      "sha256": "39f3b2485589811c9ee23e37c42c1ef4bf307a90243ec324073d89fbf36b713f"
+    },
+    {
+      "path": "assets/img/jarir-cook-in-comfort-0-thumb.webp",
+      "bytes": 10014,
+      "sha256": "a7c9663d421512045bd016ac832545fffce365a814c2003a8eb192528855ac0c"
+    },
+    {
+      "path": "assets/img/jarir-cook-in-comfort-0.jpg",
+      "bytes": 73387,
+      "sha256": "3b82da65a763064e162030021629db5e3e0c42b626cac5aa2bf3e2c61af19db6"
+    },
+    {
+      "path": "assets/img/jarir-cook-in-comfort-0.webp",
+      "bytes": 32690,
+      "sha256": "e568c3b1edfa2b95c247e9cfbd9e2c9f9d1dcde05b9e0ae35c0f201cea5db76f"
+    },
+    {
+      "path": "assets/img/jarir-eid-mubarak-0-thumb.jpg",
+      "bytes": 34885,
+      "sha256": "5db0b74691ba5510e0b2a539c73204008c4f3dc0647f6b0d70be13565a47a7b2"
+    },
+    {
+      "path": "assets/img/jarir-eid-mubarak-0-thumb.webp",
+      "bytes": 18962,
+      "sha256": "d8d7f656f53a2f7c8acc51ea7644602716ee3c41c46b266ec3c724a7591c6d7b"
+    },
+    {
+      "path": "assets/img/jarir-eid-mubarak-0.jpg",
+      "bytes": 136275,
+      "sha256": "e1764a4356a1bf345051b4a50071dee0fe54076fc5a2a980ba1ec662e0b13cba"
+    },
+    {
+      "path": "assets/img/jarir-eid-mubarak-0.webp",
+      "bytes": 68298,
+      "sha256": "b4ac9dbac71451566695e3953feefaa7f79882fd2f7397dd367dfa768e4815c9"
+    },
+    {
+      "path": "assets/img/jarir-not-just-online-0-thumb.jpg",
+      "bytes": 46164,
+      "sha256": "f11e90de4c94316f3793e387608cb4ddffd5dda4fbf5540d90806b6ad89291d9"
+    },
+    {
+      "path": "assets/img/jarir-not-just-online-0-thumb.webp",
+      "bytes": 21840,
+      "sha256": "af975c9d7cb7d2d7edf41d0522dda510508c4a1c2445f6b337338d21c3a4f6a0"
+    },
+    {
+      "path": "assets/img/jarir-not-just-online-0.jpg",
+      "bytes": 226656,
+      "sha256": "e2b7c8538571f14354a99366f022d6cc765cd5c7e0fe26aabc700356721e943a"
+    },
+    {
+      "path": "assets/img/jarir-not-just-online-0.webp",
+      "bytes": 89180,
+      "sha256": "6ec65d111ff358d2ea73057d519396f3fefb5e50716e46f9eab51a1db1184b8c"
+    },
+    {
+      "path": "assets/img/jarir-safety-backpack-0-thumb.jpg",
+      "bytes": 24446,
+      "sha256": "494175d2ee31389edfe98452562444f80239c4900a9b650f9d90a22f13ece812"
+    },
+    {
+      "path": "assets/img/jarir-safety-backpack-0-thumb.webp",
+      "bytes": 11712,
+      "sha256": "9980018936c68f68b262b4a59061def96864896d45a51f8d6dc252bc3623b688"
+    },
+    {
+      "path": "assets/img/jarir-safety-backpack-0.jpg",
+      "bytes": 92631,
+      "sha256": "2ae8ded59d922b8ba0f6b886eb5ed6ab33a37851794c77c9c810145b18ed04ec"
+    },
+    {
+      "path": "assets/img/jarir-safety-backpack-0.webp",
+      "bytes": 41500,
+      "sha256": "d7da7654e19f8c5eeb311191fc8d5961fd57dd842ddaf7a7b40d23d0b393c96e"
+    },
+    {
+      "path": "assets/img/just-samboosa-authentic-0-thumb.jpg",
+      "bytes": 41959,
+      "sha256": "77330d8f2fde38f8c75452da9bf004f2eff087f54f106b4c4fe9982c409824ad"
+    },
+    {
+      "path": "assets/img/just-samboosa-authentic-0-thumb.webp",
+      "bytes": 23596,
+      "sha256": "3f35f40207d412a87bd21dbe18ed6925feca72198cdf836efd766f0edc143872"
+    },
+    {
+      "path": "assets/img/just-samboosa-authentic-0.jpg",
+      "bytes": 186509,
+      "sha256": "2f318674274275a530a572f3eff2b8d1d991ec0335d5872218b5baf5377fd65b"
+    },
+    {
+      "path": "assets/img/just-samboosa-authentic-0.webp",
+      "bytes": 98422,
+      "sha256": "26f0051ccc3ae92b58f588b63202ff674eaee51b83a1fced0e5054af4e2fd4bb"
+    },
+    {
+      "path": "assets/img/just-samboosa-mindblown-0-thumb.jpg",
+      "bytes": 59410,
+      "sha256": "edc38918889a6b3550d63f5b2a7c64312dc82a22adc9708057316443cddf0ced"
+    },
+    {
+      "path": "assets/img/just-samboosa-mindblown-0-thumb.webp",
+      "bytes": 32634,
+      "sha256": "778408b37da57588089f94a213be8fe858a597d84b2677dee7df42f552f45b30"
+    },
+    {
+      "path": "assets/img/just-samboosa-mindblown-0.jpg",
+      "bytes": 236865,
+      "sha256": "1aa319794e801cbc12033521f46d28ad7dd162b7c76930aec1c46a427629923b"
+    },
+    {
+      "path": "assets/img/just-samboosa-mindblown-0.webp",
+      "bytes": 110622,
+      "sha256": "b4cc01894fd630899a7563ed221a4652c26a23bff497757f4c9f8453bfaf5ca6"
+    },
+    {
+      "path": "assets/img/kayal-al-tawool-0-thumb.jpg",
+      "bytes": 62470,
+      "sha256": "9ede9dda9d558735da269a107037a3b44c9814c0e73212f9b1c664e0ac9220ee"
+    },
+    {
+      "path": "assets/img/kayal-al-tawool-0-thumb.webp",
+      "bytes": 39758,
+      "sha256": "b4a83b8158af099d0cb4533878df0866cb04adc72b4a59e99807572886fd3c68"
+    },
+    {
+      "path": "assets/img/kayal-al-tawool-0.jpg",
+      "bytes": 284173,
+      "sha256": "cee05d5b8ef389139f3e4f52bfac3e300f49365de6e57c7d8a4eecc2764cc78b"
+    },
+    {
+      "path": "assets/img/kayal-al-tawool-0.webp",
+      "bytes": 172654,
+      "sha256": "41d2a0f519476a5ba532b54db3551da4e6a6c53a0e46b8c3ca13ded55d784753"
+    },
+    {
+      "path": "assets/img/kayal-kunafa-0-thumb.jpg",
+      "bytes": 69233,
+      "sha256": "5259da20a406e3396d2e2300505af5f490cc5d80fddad22fa369acd1709892fe"
+    },
+    {
+      "path": "assets/img/kayal-kunafa-0-thumb.webp",
+      "bytes": 50520,
+      "sha256": "1b599d5e6fc7451e1489e529976d645d5d4a2d9cbc56d8d306b141e25be3fa95"
+    },
+    {
+      "path": "assets/img/kayal-kunafa-0.jpg",
+      "bytes": 314535,
+      "sha256": "1a4df2a375370f6f77501f709b9cf34fe7de58c9394d142f61c941aabde560e0"
+    },
+    {
+      "path": "assets/img/kayal-kunafa-0.webp",
+      "bytes": 201712,
+      "sha256": "818c631356ca473d56a57551df0ed58f9fc477cd9356eb936c5ca117927ba636"
+    },
+    {
+      "path": "assets/img/kinza-cola-splash-0-thumb.jpg",
+      "bytes": 68702,
+      "sha256": "9d60c936881af49a644cc05c772851140a25b28fbc69cef84a5b388074d4fc3a"
+    },
+    {
+      "path": "assets/img/kinza-cola-splash-0-thumb.webp",
+      "bytes": 45990,
+      "sha256": "51e63d6c3b05ad50fad0f446286f326a3ccb357509c5e38504ddde6e06257a1e"
+    },
+    {
+      "path": "assets/img/kinza-cola-splash-0.jpg",
+      "bytes": 294253,
+      "sha256": "fb08bfc303bfb7b2ad04dc8873ed72291a297183897e0fc499ef2c5aaed03ae8"
+    },
+    {
+      "path": "assets/img/kinza-cola-splash-0.webp",
+      "bytes": 183178,
+      "sha256": "4f036e86a137f7a9cc3b91082cb763f21e63551857950931a5d63986671cab08"
+    },
+    {
+      "path": "assets/img/kinza-forget-thirst-0-thumb.jpg",
+      "bytes": 48986,
+      "sha256": "be776241d005452d74b8d3f5c8fc33f516c969b911f65fba1b466e552d50a876"
+    },
+    {
+      "path": "assets/img/kinza-forget-thirst-0-thumb.webp",
+      "bytes": 29136,
+      "sha256": "cb221a011b29ebbe52bf4c8a16f86b734eb4c7ed704947c437dc1baee4baa094"
+    },
+    {
+      "path": "assets/img/kinza-forget-thirst-0.jpg",
+      "bytes": 224632,
+      "sha256": "c2e990fab97d373a3dd6a96955a4e70ef4db4ae81e7533b73ce178f35885efb0"
+    },
+    {
+      "path": "assets/img/kinza-forget-thirst-0.webp",
+      "bytes": 127244,
+      "sha256": "9d17bf5cf0d7653d07eef7af4dec7c6fb867eae0d63882a244af28244c1d2aff"
+    },
+    {
+      "path": "assets/img/kinza-freeze-the-moment-0-thumb.jpg",
+      "bytes": 71876,
+      "sha256": "bf9087d927682d44fcf83cdbb99cf32ec5dac1609f969bcdea5b3a2c5890a2c6"
+    },
+    {
+      "path": "assets/img/kinza-freeze-the-moment-0-thumb.webp",
+      "bytes": 46560,
+      "sha256": "20a63815ab194bbe33b812182b29c3f42c3dcb83761353ca5f33e12dca6fe693"
+    },
+    {
+      "path": "assets/img/kinza-freeze-the-moment-0.jpg",
+      "bytes": 341783,
+      "sha256": "364a1965aba53bd9def9258d56cd830296cf5bc6f4bf5fed5e6a2219c04079f3"
+    },
+    {
+      "path": "assets/img/kinza-freeze-the-moment-0.webp",
+      "bytes": 215262,
+      "sha256": "30adc1d478d183a83f1c1d775c6e024ab15138f0c1ed6e88b331f5756d7c3cd3"
+    },
+    {
+      "path": "assets/img/marami-different-chips-0-thumb.jpg",
+      "bytes": 27845,
+      "sha256": "d40573e06c0a5212b01e9d57a180b1cda1a5c6742680769426d0be18cfd1b76f"
+    },
+    {
+      "path": "assets/img/marami-different-chips-0-thumb.webp",
+      "bytes": 15336,
+      "sha256": "2aa94ae613942da5bf114f790b4da68f1aa1e7a3d23a805c50911845ccde0724"
+    },
+    {
+      "path": "assets/img/marami-different-chips-0.jpg",
+      "bytes": 107290,
+      "sha256": "c3c27c1edb289311e150f708cd03a50f9048029e40d0a18ec188de1aea2d0481"
+    },
+    {
+      "path": "assets/img/marami-different-chips-0.webp",
+      "bytes": 57398,
+      "sha256": "3b3bce628416c8755abebd00002144d81ffc77558902f2c55ec4765f190232f7"
+    },
+    {
+      "path": "assets/img/mazaaq-irresistible-burger-0-thumb.jpg",
+      "bytes": 41483,
+      "sha256": "bb33648ba72a9a01d00059c52498bc104d70f732288ad1ba79a9c290a3d4bb63"
+    },
+    {
+      "path": "assets/img/mazaaq-irresistible-burger-0-thumb.webp",
+      "bytes": 26116,
+      "sha256": "2dae2c3d7a12684753c0d5a361b6ee619a71c7c3696cf18046689eb1f027fe18"
+    },
+    {
+      "path": "assets/img/mazaaq-irresistible-burger-0.jpg",
+      "bytes": 179236,
+      "sha256": "b4ff3858b1d86203b5b6087364b749dfffff8f0ea748fb4f6641f17a7e1f753d"
+    },
+    {
+      "path": "assets/img/mazaaq-irresistible-burger-0.webp",
+      "bytes": 106876,
+      "sha256": "8a01d7d1fce11972c82fbbe2ad04050d0d9cbe042dad93b5c07cb0e7e467033e"
+    },
+    {
+      "path": "assets/img/mazaaq-irresistible-burger-1-thumb.jpg",
+      "bytes": 32572,
+      "sha256": "9260bc7b6642fa4c51fa435149b1b27cfa6202caf0d97e430c1af6f2b2fc8b78"
+    },
+    {
+      "path": "assets/img/mazaaq-irresistible-burger-1-thumb.webp",
+      "bytes": 18514,
+      "sha256": "5428142e637da2d355c8ff019ca91193f2cedfb6c7ea57d0633f23f74cec8dbd"
+    },
+    {
+      "path": "assets/img/mazaaq-irresistible-burger-1.jpg",
+      "bytes": 132181,
+      "sha256": "80a8726d66ccb7120c13afb7f29611b94988875dcdb5de84a0034f81dfaaa73c"
+    },
+    {
+      "path": "assets/img/mazaaq-irresistible-burger-1.webp",
+      "bytes": 71274,
+      "sha256": "5ac87512cd2e1f4b3e8f4494b26dacb95e60612d870cad5b4e67ad546dcdf908"
+    },
+    {
+      "path": "assets/img/national-poultry-burger-starts-here-0-thumb.jpg",
+      "bytes": 57223,
+      "sha256": "6463687bfb9210f0c93a8f528bc0cf3f5bb6168e5a3f33d73f6407ed30649c42"
+    },
+    {
+      "path": "assets/img/national-poultry-burger-starts-here-0-thumb.webp",
+      "bytes": 34718,
+      "sha256": "79fe48250a5e9bf70ba38f3aa13cfc52483abb991a674d6e80b04cda3d9d3ae5"
+    },
+    {
+      "path": "assets/img/national-poultry-burger-starts-here-0.jpg",
+      "bytes": 296225,
+      "sha256": "52b21da1b710c8a2d2d8576fdbae3e2ae8d11bd03629c3701c2fae0103c64c9a"
+    },
+    {
+      "path": "assets/img/national-poultry-burger-starts-here-0.webp",
+      "bytes": 156452,
+      "sha256": "5c23405c4f3e36b2910a482108035a11a096a33a63d8dfe44c9abe04e06e750e"
+    },
+    {
+      "path": "assets/img/national-poultry-mandi-0-thumb.jpg",
+      "bytes": 45217,
+      "sha256": "f823475e1e8d8b411476ee835abc97e036e6eaa8fe112c7cf378e5ff55a6192f"
+    },
+    {
+      "path": "assets/img/national-poultry-mandi-0-thumb.webp",
+      "bytes": 31914,
+      "sha256": "8707da6fedc5efefee1c26896ab9f2e902e249a1e1ac67512199805b983b81cb"
+    },
+    {
+      "path": "assets/img/national-poultry-mandi-0.jpg",
+      "bytes": 235387,
+      "sha256": "d407982786736abea00c1c39a465166bcd4f0298f6e953e4df67fcaefe1c341c"
+    },
+    {
+      "path": "assets/img/national-poultry-mandi-0.webp",
+      "bytes": 161078,
+      "sha256": "255a1b751366a9cfd7f0031225b28d8d189120d86e3aa75f7071cf3f9882268a"
+    },
+    {
+      "path": "assets/img/national-poultry-mandi-1-thumb.jpg",
+      "bytes": 46313,
+      "sha256": "c9030dceaa5eb54f6061a63836df8d727bff3f860a97e0d5323a653562ca8357"
+    },
+    {
+      "path": "assets/img/national-poultry-mandi-1-thumb.webp",
+      "bytes": 32590,
+      "sha256": "9606bcfb8c88b8adc34599a65c3feaf1ca17606ba9338b63ada61cd823ef412f"
+    },
+    {
+      "path": "assets/img/national-poultry-mandi-1.jpg",
+      "bytes": 220998,
+      "sha256": "f8cd34d208359c64685db46389c67bf1459fa600fc356975e5a34170c3c1fb3e"
+    },
+    {
+      "path": "assets/img/national-poultry-mandi-1.webp",
+      "bytes": 151250,
+      "sha256": "ef3bab98ceccdc3f51ee16454cf730122d0ef1729da85915305c8c9552f259b0"
+    },
+    {
+      "path": "assets/img/notion-arrab-afkarak-0-thumb.jpg",
+      "bytes": 39912,
+      "sha256": "fc35f2009f4b4edab29d95f6ee8e99027a2b7d05758fd1363f04bb75397f3224"
+    },
+    {
+      "path": "assets/img/notion-arrab-afkarak-0-thumb.webp",
+      "bytes": 14556,
+      "sha256": "9f60491e6a7bec4e3b09a263e5334382d7aeb41b53008ed9588408fcce1ce1b6"
+    },
+    {
+      "path": "assets/img/notion-arrab-afkarak-0.jpg",
+      "bytes": 142330,
+      "sha256": "36e19544858f18a22e63469bbd2929c23026a64a8476f3cc6e7ed2ea8d3dc934"
+    },
+    {
+      "path": "assets/img/notion-arrab-afkarak-0.webp",
+      "bytes": 43406,
+      "sha256": "4598db2977f3d4f71aa46269cc900a712142682cd91cb1c0904651f841cf3723"
+    },
+    {
+      "path": "assets/img/pizza-offers-beyond-imagination-0-thumb.jpg",
+      "bytes": 29303,
+      "sha256": "ea8331f125878a1ef69327154d4eb7aece40cf85c7e6b58a1e6a67ee1d04fe0a"
+    },
+    {
+      "path": "assets/img/pizza-offers-beyond-imagination-0-thumb.webp",
+      "bytes": 18010,
+      "sha256": "63d606b67d151a0216ea95bf5fe079edc3918af643daf97f86ee22d8d5ce93f0"
+    },
+    {
+      "path": "assets/img/pizza-offers-beyond-imagination-0.jpg",
+      "bytes": 119879,
+      "sha256": "c82b72938e78348e519ce7e2c61347d7c9122d05e2821ee0188b02a35d0d7a29"
+    },
+    {
+      "path": "assets/img/pizza-offers-beyond-imagination-0.webp",
+      "bytes": 68696,
+      "sha256": "8b6182d039a7ee1d5838e0eb0be4e7805fc4460b9741a4d12ed5a6409bdba978"
+    },
+    {
+      "path": "assets/img/pizza-offers-beyond-imagination-1-thumb.jpg",
+      "bytes": 24493,
+      "sha256": "783ca07650b778e0f33b0bfa04e981839c5d7ff664cc0a9792f7d89d8215c98b"
+    },
+    {
+      "path": "assets/img/pizza-offers-beyond-imagination-1-thumb.webp",
+      "bytes": 14020,
+      "sha256": "0e880799eaf8a0bf6158c28bd53e031465d68bdea0571db8da7d4d3c920103a6"
+    },
+    {
+      "path": "assets/img/pizza-offers-beyond-imagination-1.jpg",
+      "bytes": 97288,
+      "sha256": "cded4c41ad48a3ba52e7fad98323507907d2e6262af27cb301fce1fe2bc39311"
+    },
+    {
+      "path": "assets/img/pizza-offers-beyond-imagination-1.webp",
+      "bytes": 53260,
+      "sha256": "f198b24a84b8048260c935924ff2fa1f043d714168adc758ce033eaa783a93bc"
+    },
+    {
+      "path": "assets/img/qiddiya-best-tourism-city-0-thumb.jpg",
+      "bytes": 54551,
+      "sha256": "fb620e925475bac3af3866145fc0714133fc06bbd37a450f5bfc92af0ff9bda2"
+    },
+    {
+      "path": "assets/img/qiddiya-best-tourism-city-0-thumb.webp",
+      "bytes": 39528,
+      "sha256": "a321779df1c9f45fbab8e11260e9ce9e47fd721729ddba5f1fe893d6a0016bc0"
+    },
+    {
+      "path": "assets/img/qiddiya-best-tourism-city-0.jpg",
+      "bytes": 303580,
+      "sha256": "fad0ec3cff6a29dcd98dc6b2a94de42ba8b520bc4043712a3c4c7f7d4bd66c9d"
+    },
+    {
+      "path": "assets/img/qiddiya-best-tourism-city-0.webp",
+      "bytes": 225020,
+      "sha256": "f064fe5d329dff7a07bafd260f01859ca58b31dd6d1cff30fde66a7b1ddb5495"
+    },
+    {
+      "path": "assets/img/qiddiya-best-tourism-city-1-thumb.jpg",
+      "bytes": 76912,
+      "sha256": "b8f988ddc64646bef3c84a57904d76c7cf95fce0d93553c06bfa3011f686d48e"
+    },
+    {
+      "path": "assets/img/qiddiya-best-tourism-city-1-thumb.webp",
+      "bytes": 64836,
+      "sha256": "12cef813404008c0952edf753f0011622fe45cd0e725a21714f68562285850f2"
+    },
+    {
+      "path": "assets/img/qiddiya-best-tourism-city-1.jpg",
+      "bytes": 427832,
+      "sha256": "c5b4520e6ebe6b8f0292bce832a10895791a415473e74ff25419cb5246eae7fd"
+    },
+    {
+      "path": "assets/img/qiddiya-best-tourism-city-1.webp",
+      "bytes": 338890,
+      "sha256": "1e5cc6855711c10645ba8e379c59ee7686b4cbc7624b1d4a333e6f649a9a8e24"
+    },
+    {
+      "path": "assets/img/romansia-heart-loves-food-0-thumb.jpg",
+      "bytes": 95256,
+      "sha256": "04c29c317235cda27a2c4cfefab5982bf5f5cc7d0b31fd5d8ea0382f6bf998a4"
+    },
+    {
+      "path": "assets/img/romansia-heart-loves-food-0-thumb.webp",
+      "bytes": 75738,
+      "sha256": "412a6704d1e1a635641ddb45e8c65cab9bb934c3a1967c44f25028f230fde340"
+    },
+    {
+      "path": "assets/img/romansia-heart-loves-food-0.jpg",
+      "bytes": 257746,
+      "sha256": "a4ce633d6bc21047aee7fa3f9dbe3d70ed2498d9aa657edecdff9cdc9c20f942"
+    },
+    {
+      "path": "assets/img/romansia-heart-loves-food-0.webp",
+      "bytes": 195192,
+      "sha256": "7710fc19215a92c3f2a75d78279348b705c31c84df928390e4a484c593351f72"
+    },
+    {
+      "path": "assets/img/romansia-ideal-restaurant-0-thumb.jpg",
+      "bytes": 31301,
+      "sha256": "6e21cedd312ba7abb0742509f63df4dfffb175d8682a56417281a1ba41d643be"
+    },
+    {
+      "path": "assets/img/romansia-ideal-restaurant-0-thumb.webp",
+      "bytes": 18402,
+      "sha256": "c1cfd793b58d2bdaca327af1eec3fae36d3f2d05cb46a2c16002ba7a0eaf808e"
+    },
+    {
+      "path": "assets/img/romansia-ideal-restaurant-0.jpg",
+      "bytes": 123764,
+      "sha256": "49b6f6ecddc95786199071abd50e383bdb6b00cc3bf07127e3e90840666e3c6b"
+    },
+    {
+      "path": "assets/img/romansia-ideal-restaurant-0.webp",
+      "bytes": 64966,
+      "sha256": "b16544200f234c530134126132a0fa8902939f75e8a971e639262cfe39c89072"
+    },
+    {
+      "path": "assets/img/sadia-field-fry-0-thumb.jpg",
+      "bytes": 79338,
+      "sha256": "daf3c186ab88679e7de509d543aaf811466f18bd74b2fa5b3ceab1a9f0d908fb"
+    },
+    {
+      "path": "assets/img/sadia-field-fry-0-thumb.webp",
+      "bytes": 55046,
+      "sha256": "b7d3331c5d2354d36588da2eed1bd44774aae1f52303b28f88e462f9de5a22f4"
+    },
+    {
+      "path": "assets/img/sadia-field-fry-0.jpg",
+      "bytes": 364465,
+      "sha256": "a11adc31d513bbb96fc0818cfe3d3e8dfd286a837e39c9217fec8fdfdb4a13fc"
+    },
+    {
+      "path": "assets/img/sadia-field-fry-0.webp",
+      "bytes": 221812,
+      "sha256": "8e3eb9d126956a987ddb65167456f30ea816b925fa801b2b46e4afb2193e2a71"
+    },
+    {
+      "path": "assets/img/sadia-ramadan-offers-0-thumb.jpg",
+      "bytes": 47312,
+      "sha256": "9f58121dd487a7bfce5d3930aad457e69ba956c53f40f9b6480595f6241450e4"
+    },
+    {
+      "path": "assets/img/sadia-ramadan-offers-0-thumb.webp",
+      "bytes": 30942,
+      "sha256": "4ff2cd53061aff2bb31083c237402cdaab20d811a198a7f0bf096fb8f27c4fc0"
+    },
+    {
+      "path": "assets/img/sadia-ramadan-offers-0.jpg",
+      "bytes": 211156,
+      "sha256": "a930cf1945710658800a8274a15691d52f86ec486d9524c99ecba980393a5f7f"
+    },
+    {
+      "path": "assets/img/sadia-ramadan-offers-0.webp",
+      "bytes": 129266,
+      "sha256": "b1664b374299beb2acf4ec0b13688c038fbd7ec0a72f65ba64c01870aa1018db"
+    },
+    {
+      "path": "assets/img/saudia-cheese-of-kings-0-thumb.jpg",
+      "bytes": 59537,
+      "sha256": "364b6a0f15a3bb638a4bf6157f596c5f79c1c54222817dec70a3974992f2c30a"
+    },
+    {
+      "path": "assets/img/saudia-cheese-of-kings-0-thumb.webp",
+      "bytes": 32508,
+      "sha256": "f1783fd5ece746afe63c8fee14be37a53da5b69e8bfca392ef6cd59f75b2480b"
+    },
+    {
+      "path": "assets/img/saudia-cheese-of-kings-0.jpg",
+      "bytes": 257168,
+      "sha256": "0a432b4fb7949707683d7a5023d40be1932acd69000020061c5988b1fdb3b650"
+    },
+    {
+      "path": "assets/img/saudia-cheese-of-kings-0.webp",
+      "bytes": 131392,
+      "sha256": "a9b29b401f1c35a61b083dd3f9fcd0ec8b29f07e3b0028a1727a33e674968299"
+    },
+    {
+      "path": "assets/img/shawarmer-different-0-thumb.jpg",
+      "bytes": 52776,
+      "sha256": "608244478247ce19be9df70b1b5b01c65e2d103b89926f999b9907c4d3d38ae6"
+    },
+    {
+      "path": "assets/img/shawarmer-different-0-thumb.webp",
+      "bytes": 31596,
+      "sha256": "65b0e483e4ec78bf47f190e452944056fa3dce1a34e6a0d056b61d933a693806"
+    },
+    {
+      "path": "assets/img/shawarmer-different-0.jpg",
+      "bytes": 231722,
+      "sha256": "c43ce5a225e1e813666defbb258f27c7b1097af4377604835aff0ba67fa9e0aa"
+    },
+    {
+      "path": "assets/img/shawarmer-different-0.webp",
+      "bytes": 137788,
+      "sha256": "a106b422549935b7be88b4ff688555414cfdae5b1db574901a7103f14cb10602"
+    },
+    {
+      "path": "assets/img/shawarmer-golden-0-thumb.jpg",
+      "bytes": 31401,
+      "sha256": "6272daaf730025ab0dfa5f427286a457340b496cefab148cab47a7349c5eeb1b"
+    },
+    {
+      "path": "assets/img/shawarmer-golden-0-thumb.webp",
+      "bytes": 18250,
+      "sha256": "26798ee5c39a75b608369d19b3d9f4172ad0d41a154ba8693d255814aee8c820"
+    },
+    {
+      "path": "assets/img/shawarmer-golden-0.jpg",
+      "bytes": 135153,
+      "sha256": "280d41fa8bc21b4362a51eeb697edc413e49e4432f5db25e21ac32920791cf68"
+    },
+    {
+      "path": "assets/img/shawarmer-golden-0.webp",
+      "bytes": 72072,
+      "sha256": "23b24d3c24181a662c14fd991bac378faf6b85bb3cad180f537085ade942ae67"
+    },
+    {
+      "path": "assets/img/sultan-fish-crispy-0-thumb.jpg",
+      "bytes": 62107,
+      "sha256": "6d4ac71a6b8f8caef87c8bc1cbf2358c62eebcb4ad00aaf3bdc3156670f47c3f"
+    },
+    {
+      "path": "assets/img/sultan-fish-crispy-0-thumb.webp",
+      "bytes": 38506,
+      "sha256": "f3c71eabaddaa9f3bf49af1f14c74b3a1ddd28703eeedd3c1aa92ce38a9bce18"
+    },
+    {
+      "path": "assets/img/sultan-fish-crispy-0.jpg",
+      "bytes": 256366,
+      "sha256": "bedd9cf13aeb2b2b0233b18fdc6e3132f535e576cf8971ebd181fa861882f1a9"
+    },
+    {
+      "path": "assets/img/sultan-fish-crispy-0.webp",
+      "bytes": 142964,
+      "sha256": "5e18741a0c02bd95db21df5440266c8be221f5c97d62be4c3450e90a65e3b6e5"
+    },
+    {
+      "path": "assets/img/takohat-forget-your-troubles-0-thumb.jpg",
+      "bytes": 27615,
+      "sha256": "598ea8091805c29d27914eae95d212f152ffd8f693ed42b801b6e10e6681c8a4"
+    },
+    {
+      "path": "assets/img/takohat-forget-your-troubles-0-thumb.webp",
+      "bytes": 15598,
+      "sha256": "d4f13ef8ec318597ba54925f73facad56ee75bfec90cde20bea9616f11678f99"
+    },
+    {
+      "path": "assets/img/takohat-forget-your-troubles-0.jpg",
+      "bytes": 113139,
+      "sha256": "a97808940220e32c4673ea4b302c79d931cc7fd29b18b54b6a53c55b1be4e57c"
+    },
+    {
+      "path": "assets/img/takohat-forget-your-troubles-0.webp",
+      "bytes": 58662,
+      "sha256": "794c963400f43a3a5ebdd8e66cc50c2534bcecba8ba4e102244a32da2048b6ac"
+    },
+    {
+      "path": "assets/img/takohat-forget-your-troubles-1-thumb.jpg",
+      "bytes": 24826,
+      "sha256": "64dbdeb53dbb035dd2170e4a5278ba1bf7dfbc80bede8dd383695a55c3dd26dd"
+    },
+    {
+      "path": "assets/img/takohat-forget-your-troubles-1-thumb.webp",
+      "bytes": 13656,
+      "sha256": "12bed588092ef43b19b25c86b07a16da68511cbd7e427d391e8be5e3d8aa5731"
+    },
+    {
+      "path": "assets/img/takohat-forget-your-troubles-1.jpg",
+      "bytes": 103639,
+      "sha256": "98ef7c359f16a16cb3558053bed22955627e8510550d4efbbbb5c79f53a5e3a9"
+    },
+    {
+      "path": "assets/img/takohat-forget-your-troubles-1.webp",
+      "bytes": 52256,
+      "sha256": "beda9447c90c6256cc5c9858123216f1b2b50cef05265503cfa004a549b239a9"
+    },
+    {
+      "path": "assets/img/tazaj-changes-your-mood-0-thumb.jpg",
+      "bytes": 46619,
+      "sha256": "b5074abfca70ca95c7a12117e53faaad7931c9fd213f21b680aac68d64339a44"
+    },
+    {
+      "path": "assets/img/tazaj-changes-your-mood-0-thumb.webp",
+      "bytes": 33498,
+      "sha256": "2654649a82a3a978fbf60343eddbd781cba4a541bb5372a351e56fadaf592c14"
+    },
+    {
+      "path": "assets/img/tazaj-changes-your-mood-0.jpg",
+      "bytes": 220877,
+      "sha256": "052a6d80dd7410291fc652d5f14b7acb741afd1cd15927b00d7aa8e7b8ce92b0"
+    },
+    {
+      "path": "assets/img/tazaj-changes-your-mood-0.webp",
+      "bytes": 152468,
+      "sha256": "f2cba8ab8f7dafe14113d4fd3aada5c7e282565822c3f46a3097e675d01fa166"
+    },
+    {
+      "path": "assets/img/tazaj-changes-your-mood-1-thumb.jpg",
+      "bytes": 42077,
+      "sha256": "c1be8f086c82af7fa82f8a256ce670094b6cc37b181b217d99be2b67acaf6d24"
+    },
+    {
+      "path": "assets/img/tazaj-changes-your-mood-1-thumb.webp",
+      "bytes": 28920,
+      "sha256": "98d2f6309eaf3eb41f71115f8140df8b8e83b5437a29d578780deb8febe72f7d"
+    },
+    {
+      "path": "assets/img/tazaj-changes-your-mood-1.jpg",
+      "bytes": 190467,
+      "sha256": "5a5d3c885035f3304527570530c3f1ba4091fb2e67266991644b08824ab61bff"
+    },
+    {
+      "path": "assets/img/tazaj-changes-your-mood-1.webp",
+      "bytes": 122510,
+      "sha256": "2e35378539f294616d2d1d8cda1343309b25f48092061e6a9639fec5af3f4d50"
+    },
+    {
+      "path": "assets/img/tazaj-city-of-crispy-0-thumb.jpg",
+      "bytes": 102226,
+      "sha256": "63151981bfc1bef8bf3c41dd18c7269d48273ddc484cad6de4d885985b46d60f"
+    },
+    {
+      "path": "assets/img/tazaj-city-of-crispy-0-thumb.webp",
+      "bytes": 80190,
+      "sha256": "df4924edd33a405a4f1126a6de3a3d38a15a4fc5c8112be7a7c40838a847b1ee"
+    },
+    {
+      "path": "assets/img/tazaj-city-of-crispy-0.jpg",
+      "bytes": 466131,
+      "sha256": "3d596ebca42c65f97435cbe30662721066bc4184bc7cb92dfbab87dc4ef6104f"
+    },
+    {
+      "path": "assets/img/tazaj-city-of-crispy-0.webp",
+      "bytes": 325048,
+      "sha256": "35aabe6872f71fbaa0ef8037e70060270091c98fbf65cc84f370e75d4c778395"
+    },
+    {
+      "path": "assets/img/tazaj-crazy-taste-0-thumb.jpg",
+      "bytes": 42151,
+      "sha256": "101f75e1706f3a1be2dc42ed30f7618e47f8ef63b3d786031b0074c95605d940"
+    },
+    {
+      "path": "assets/img/tazaj-crazy-taste-0-thumb.webp",
+      "bytes": 24186,
+      "sha256": "175a1d916bfd037308505245eacb84a072a0b9861e2a16224c4beace25d75a06"
+    },
+    {
+      "path": "assets/img/tazaj-crazy-taste-0.jpg",
+      "bytes": 180021,
+      "sha256": "168f414eec1bf510cd32d0a0e7b62aaf36800d6ae57dd0f0f46b27de431cb16d"
+    },
+    {
+      "path": "assets/img/tazaj-crazy-taste-0.webp",
+      "bytes": 100396,
+      "sha256": "76cd78dec1c927c5a2f196ad622f142648ae9f429946e8f5e597646da7a9991b"
+    },
+    {
+      "path": "assets/img/tazaj-jumua-not-complete-0-thumb.jpg",
+      "bytes": 84276,
+      "sha256": "e5fc867d72ae4707032483e21238f74b1989356a41909a229fdd64de566e95a6"
+    },
+    {
+      "path": "assets/img/tazaj-jumua-not-complete-0-thumb.webp",
+      "bytes": 58106,
+      "sha256": "d074b1b91aeb073556496d7c79734e80a82523219bb6686c45ef5e8ab20c27b1"
+    },
+    {
+      "path": "assets/img/tazaj-jumua-not-complete-0.jpg",
+      "bytes": 370446,
+      "sha256": "f157fd5179f1299e1d56cf2921075087a51ce860940862541468f9c5ecae113f"
+    },
+    {
+      "path": "assets/img/tazaj-jumua-not-complete-0.webp",
+      "bytes": 227882,
+      "sha256": "dbada65a1fd58a03e7b59dd1f770692d3a9da7c7fd15cc6aaf9811593b0f5952"
+    },
+    {
+      "path": "assets/img/tazaj-nothing-but-tazaj-0-thumb.jpg",
+      "bytes": 49597,
+      "sha256": "65cebc06f4e3edf01e3cb667549d9752e9e37477babae653664f2fd1bf68f065"
+    },
+    {
+      "path": "assets/img/tazaj-nothing-but-tazaj-0-thumb.webp",
+      "bytes": 28824,
+      "sha256": "cc21dff401605dec3cd372bc6c6408afe125a921704cd1892271e45e94fdcee8"
+    },
+    {
+      "path": "assets/img/tazaj-nothing-but-tazaj-0.jpg",
+      "bytes": 239197,
+      "sha256": "c2b35ca12b9cc486ca9fc93ca86c69e1aba2c3373b7037eb6dbaa05ad488fef5"
+    },
+    {
+      "path": "assets/img/tazaj-nothing-but-tazaj-0.webp",
+      "bytes": 130256,
+      "sha256": "6be02020095dfacdb7401799fa46857202806e950912a7574a66ec78a6eb7bbd"
+    },
+    {
+      "path": "assets/img/the-cake-house-makes-your-day-0-thumb.jpg",
+      "bytes": 45142,
+      "sha256": "e9a13440269096bfb790f756d729cdeb4d3d6b10f167d04da373c109397282dd"
+    },
+    {
+      "path": "assets/img/the-cake-house-makes-your-day-0-thumb.webp",
+      "bytes": 23710,
+      "sha256": "60697861d6a20fbda97dc33fc03e2cf3ed304628eb50d35290e9af7a654e3bcb"
+    },
+    {
+      "path": "assets/img/the-cake-house-makes-your-day-0.jpg",
+      "bytes": 177720,
+      "sha256": "4043b775fe6f9c38c9dca235a0ab921251c0a5e2041ab659b40aef942340023c"
+    },
+    {
+      "path": "assets/img/the-cake-house-makes-your-day-0.webp",
+      "bytes": 84260,
+      "sha256": "cabab7d9cdd72ac85657bd3445ec88883b711dbebf6fc8c65bbf922999f24ff9"
+    },
+    {
+      "path": "assets/img/vimto-ramadan-kareem-0-thumb.jpg",
+      "bytes": 94078,
+      "sha256": "ab74c42923f77e7762c96b06f024ac8133558e486f2e488ade88babaca4a012e"
+    },
+    {
+      "path": "assets/img/vimto-ramadan-kareem-0-thumb.webp",
+      "bytes": 64800,
+      "sha256": "81481bc33c1c9abff0f8d2a0bef81bb16d8d7a342d64a296a2472c17fcd3007e"
+    },
+    {
+      "path": "assets/img/vimto-ramadan-kareem-0.jpg",
+      "bytes": 424555,
+      "sha256": "7833ec0b46aef4c4de94137a4f667518264074f6add93b72d9377b99fdeccdb0"
+    },
+    {
+      "path": "assets/img/vimto-ramadan-kareem-0.webp",
+      "bytes": 266948,
+      "sha256": "a002fc85adc2e283e299a79115551e27786a1ae7787363bb69bc79ea9618b48e"
+    },
+    {
+      "path": "assets/js/cv.js",
+      "bytes": 25919,
+      "sha256": "53afa3c8885df31787ba815520309ad736c42825e190f6c7dd6bb0e06418d0e4"
+    },
+    {
+      "path": "assets/js/data.js",
+      "bytes": 33829,
+      "sha256": "1d522b2545ca582f69e7035b12be7f01b123e919b1afc021d35572ac57189d2c"
+    },
+    {
+      "path": "assets/js/nav.js",
+      "bytes": 1200,
+      "sha256": "a255ae774b5c585dcfa342bbe2ba469b5bcc38d36f67f5ce7e7b44b2f7957a7e"
+    },
+    {
+      "path": "assets/js/site.js",
+      "bytes": 56703,
+      "sha256": "c86f4f88e66f96ca36510894b7a304ad1a79670ee32f6c27fae6fe7b09c7c8cd"
+    },
+    {
+      "path": "assets/tools/adobe-wordmark.svg",
+      "bytes": 2059,
+      "sha256": "57741996cf940d077031773381bf5a7ca5d4920e965d7b25ed3d2b869380fe62"
+    },
+    {
+      "path": "assets/tools/capcut-wordmark.svg",
+      "bytes": 1754,
+      "sha256": "e0cd090bd9a94ee4d46073cf904f38c8ad9eb8168cbb33fdd4e73b41f908470b"
+    },
+    {
+      "path": "assets/tools/capcut.svg",
+      "bytes": 529,
+      "sha256": "1673e8216af7746473471a277e4f640282e0d75bb886832b1634a3e4ffe09c45"
+    },
+    {
+      "path": "assets/tools/gemini.svg",
+      "bytes": 2836,
+      "sha256": "8ab0a9bafec11f7e69bcb9fc4ffd8f1bc927d1ddcbbb6ff36dee5ae8b5a9d602"
+    },
+    {
+      "path": "build/_websrc/albaik.png",
+      "bytes": 28018,
+      "sha256": "437f2b98586681bcb4141b9efaf5a496fdc84a31ba9105fce01b53a4e185a041"
+    },
+    {
+      "path": "build/_websrc/almarai.svg",
+      "bytes": 11648,
+      "sha256": "44c0b08957f5b4ff82f13ccd1a9c44323f54bcd51032d256841bc48076b4d612"
+    },
+    {
+      "path": "build/_websrc/dubai.svg",
+      "bytes": 46715,
+      "sha256": "c7afc48ffde6ee5b5e0ed0ea370afd935d242b3a18644ee2f227d4023438d784"
+    },
+    {
+      "path": "build/_websrc/hungerstation.svg",
+      "bytes": 5867,
+      "sha256": "18addf80ef071411615ab9bf336b3b27bbeb95574b6b068fb3b916b6b1d9900e"
+    },
+    {
+      "path": "build/_websrc/indomie.png",
+      "bytes": 9669,
+      "sha256": "3337cebdcf00eba75991ec31cbb71972a004d1e09ad6a0f198d395bb42072005"
+    },
+    {
+      "path": "build/_websrc/jarir.svg",
+      "bytes": 4070,
+      "sha256": "f1ac45ef5589a59c61994aa4ed376ee4ec3dee3b9b2e693967908c9811b16aa3"
+    },
+    {
+      "path": "build/_websrc/shawarmer.jpg",
+      "bytes": 41142,
+      "sha256": "5f01daabec2c720dfddb2875d9772af8691496775c254274509cd077cd78fb48"
+    },
+    {
+      "path": "build/assets.json",
+      "bytes": 49293,
+      "sha256": "36e56ee975d5df4d7efc5946209b08ebfcd46a839a2efcac54b0f02172000c21"
+    },
+    {
+      "path": "build/brand_logos.py",
+      "bytes": 26667,
+      "sha256": "cecf9795266fed05903ccb919379294f11433ebeb5683fb5a935d263718cdfbd"
+    },
+    {
+      "path": "build/build_data.py",
+      "bytes": 8046,
+      "sha256": "8f5d43fbd5190e71da975fa5ab3c3cf8a1fb11287d9c32fc79ead960f95d734f"
+    },
+    {
+      "path": "build/cv_pdf.py",
+      "bytes": 3113,
+      "sha256": "0641a965aa97af7e8c0ee0219922653eb2b38ff37d40d329e318856dd4e167ca"
+    },
+    {
+      "path": "build/inventory.json",
+      "bytes": 22586,
+      "sha256": "793842399d4d3469512ecb3ae66117ccccee8eee5193044f65134f1e314fe37f"
+    },
+    {
+      "path": "build/inventory.py",
+      "bytes": 1389,
+      "sha256": "47b1c4583fa57622bd4e349cf21c93710a09d3936e1afdd3433520ef2ca28dec"
+    },
+    {
+      "path": "build/light_logos.py",
+      "bytes": 2887,
+      "sha256": "60336f21631f52cf204896886a40a5cda91aeffe828f1ab4d24a58d5a40b6341"
+    },
+    {
+      "path": "build/llms.py",
+      "bytes": 5075,
+      "sha256": "0af38c208a848aab087e834caa37a7af44c61a1b8b85459afe9ca75c841327aa"
+    },
+    {
+      "path": "build/manifest.json",
+      "bytes": 59509,
+      "sha256": "0de9978a62ed100efbc58df89191b09c8ebecc565833a1c2bd3d037d19abe11a"
+    },
+    {
+      "path": "build/manifest.py",
+      "bytes": 23201,
+      "sha256": "691c65b14c5d08ce61509a95e8e34b6bc17eacc980d65af9ca03dd1a052fd1a2"
+    },
+    {
+      "path": "build/optimize.py",
+      "bytes": 7812,
+      "sha256": "b130b1627adb425401c0c52e50c3de3152469357ca6634add0fa2e9552b1b95c"
+    },
+    {
+      "path": "cv.html",
+      "bytes": 53220,
+      "sha256": "3e9c6b69b0d3d4ddd6ac1d737f4fad148ca8a213a87c9a396e558d6cdad79401"
+    },
+    {
+      "path": "index.html",
+      "bytes": 25890,
+      "sha256": "2e3e0a5eda973297b840481b79a88a70eaefef06088dc63c73a91dbc98d8ae1e"
+    },
+    {
+      "path": "llms-full.txt",
+      "bytes": 23101,
+      "sha256": "da8db5ca76b30a8d072b75d0a701f8c88cee04a961bb23143ff2db298f6a6646"
+    },
+    {
+      "path": "llms.txt",
+      "bytes": 4654,
+      "sha256": "664e376dbaec85b250ad6e208b9d5eac50cdd067c20b8527c96b00bf4ca1a7d1"
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 621,
+      "sha256": "86adc23f1874e3b1d665addc205c6944acf002cb992428f197373e40bfa9a0f1"
+    },
+    {
+      "path": "sitemap.xml",
+      "bytes": 464,
+      "sha256": "0a8ed723ff927023d362d35f90e2d9c50f4d58c36d6b614fc2c8997eb4dfdd16"
+    },
+    {
+      "path": "v1.html",
+      "bytes": 50285,
+      "sha256": "cb711e2c054c9163ccfd15c14e5e8e837fafadb172902929d06b603199dbfec6"
+    },
+    {
+      "path": "v2.html",
+      "bytes": 82363,
+      "sha256": "962ad510af3888bf93ad62673a493f7040eb64301513bf8ee1465dcfd37b123c"
+    },
+    {
+      "path": "v3.html",
+      "bytes": 54218,
+      "sha256": "dd3913c17c540ae57cc87bade630d6d414ab9b1cf71e01a4570b28db0ec84b26"
+    },
+    {
+      "path": "v4.html",
+      "bytes": 48134,
+      "sha256": "25500605f21043981ba6aef43d54a2f4dd5a56e3c056b5b90591afb541968c4b"
+    },
+    {
+      "path": "versions.html",
+      "bytes": 5508,
+      "sha256": "4374a62d3328b9779288c117d1c8805da2d25a5634149426c3bfbee299ed21cb"
+    }
+  ],
+  "externalBrandSource": {
+    "source": "separate read-only design archive",
+    "bytes": 1488969,
+    "sha256": "578aedebc51623abeca08128b2716fab754dd99a1ed27d0967c34f072571f4b0"
+  }
+}
