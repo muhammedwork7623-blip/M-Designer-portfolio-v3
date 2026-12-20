@@ -182,13 +182,14 @@ export async function mount(canvas,motion){
  if(gl.isContextLost()){tex.dispose();renderer.dispose();throw Error('Context unavailable')}
  const hero=canvas.closest('section')
  let maxRatio=1,fastRatio=1,settleTimer,finalFrame=false
- let active=true,frame=0,start=0,w,h,portrait,scale=1,px=0,py=0,tx=0,ty=0,drag=0,orbit=0,pointer=null
+ let active=true,frame=0,start=0,w,h,portrait,headroom=0,px=0,py=0,tx=0,ty=0,drag=0,orbit=0,pointer=null
  const clamp=(a,l=0,r=1)=>Math.max(l,Math.min(r,a))
  function resize(){
   w=canvas.clientWidth;h=canvas.clientHeight
   if(!w||!h)return
-  portrait=w/h<=1.02
-  scale=portrait?Math.max(.94,1.77*w/h):1
+  // Grid owns the available space. Canvas aspect alone cannot identify a stacked layout.
+  portrait=getComputedStyle(hero).getPropertyValue('--stack').trim()==='1'
+  headroom=document.querySelector('header').offsetHeight/h
   maxRatio=Math.min(devicePixelRatio,1.65,Math.sqrt((cpu?1050000:2040000)/w/h))
   fastRatio=Math.min(maxRatio,Math.sqrt(tiers[tier]/w/h))
   if(!active)return
@@ -219,9 +220,11 @@ export async function mount(canvas,motion){
   orbit+=(drag-orbit)*(1-Math.pow(pointer===null?.885:.62,dt))
   const angle=still?0:orbit
   const wide=w/h
-  const offX=portrait?0:dir*Math.min(.222,.16+.038*wide)
-  const offY=portrait?.18:.003
-  cam.fov=portrait?2*Math.atan(2.98*scale/wide/10)*180/Math.PI:Math.max(39,51/wide)
+  const offX=portrait?0:dir*Math.min(.222,Math.max(.216,.16+.038*wide))
+  const offY=portrait ? .025-headroom/2 : .003
+  // Bound the projected mark by both available width and header-free height.
+  const span=portrait?Math.max(5.8/wide,5.65/(1-headroom)):Math.max(7.08,10.5/wide)
+  cam.fov=2*Math.atan(span/20)*180/Math.PI
   cam.setViewOffset(w,h,w*offX*(1-.75*travel),offY*h,w,h)
   cam.position.set(.24+1.04*rx+angle+intro*1.98-1.28*travel,.26-.44*ry-.63*intro+.87*travel,10+intro*1.72-4.3*travel)
   cam.lookAt(0,-.08+travel*.56,0)
