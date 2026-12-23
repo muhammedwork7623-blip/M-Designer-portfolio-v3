@@ -21,7 +21,7 @@ export function archive({$,all,t,home},data){
    if(el.selectedIndex===-1)el.selectedIndex=0
   })
   compact=q.get('view')==='list'
-  limit=Math.max(9,Math.min(75,Number.parseInt(q.get('limit'))||9))
+  limit=Math.max(9,Math.min(data.index.length,Number.parseInt(q.get('limit'))||9))
   update(false)
  }
  function update(write=true){
@@ -32,7 +32,7 @@ export function archive({$,all,t,home},data){
   if(compact)q.set('view','list')
   $('.results').classList.toggle('compact',compact)
   all('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.mode==='list')===compact)))
-  limit=Math.min(limit,75)
+  limit=Math.min(limit,data.index.length)
   if(limit>9)q.set('limit',limit)
   const suffix=q.size?'?'+q:''
   if(write)history.replaceState(null,'',home+suffix+'#archive')
@@ -49,7 +49,7 @@ export function archive({$,all,t,home},data){
    a.href=home+'project/'+x.id+'/'+(query.size?'?'+query:'')
   }
   cards.forEach((a,id)=>a.hidden=!shown.has(id))
-  $('#count').innerHTML=`<bdi>${list.length} / 75</bdi> ${t('مشروعًا','projects')}${reset?` <button class="reset">${t('مسح الفلاتر','Clear filters')}</button>`:''}`
+  $('#count').innerHTML=`<bdi>${list.length} / ${data.index.length}</bdi> ${t('مشروعًا','projects')}${reset?` <button class="reset">${t('مسح الفلاتر','Clear filters')}</button>`:''}`
   $('.load').innerHTML=!list.length?`<p>${t('لا توجد أعمال مطابقة. جرّب البحث باسم آخر.','No matches. Try another brand or title.')}</p>`:list.length>limit?`<button class="more">${t('المزيد من الأعمال','More work')} ${ico('plus')}</button>`:''
  }
  $('.results').addEventListener('click',e=>{
