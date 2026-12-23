@@ -76,10 +76,10 @@ function unavailable(img){
 document.addEventListener('error',e=>{if(e.target instanceof HTMLImageElement)unavailable(e.target)},true)
 all('img').filter(im=>im.complete&&!im.naturalWidth).forEach(unavailable)
 async function index(){
- const r=await fetch(base+'index.json?v=barns76',{signal:AbortSignal.timeout(15000)})
+ const r=await fetch(base+'index.json?v=google77',{signal:AbortSignal.timeout(15000)})
  if(!r.ok)throw Error()
  const data=await r.json()
- if(!Array.isArray(data.index)||data.index.length!==76||new Set(data.index.map(x=>x.id)).size!==76||
+ if(!Array.isArray(data.index)||data.index.length!==77||new Set(data.index.map(x=>x.id)).size!==77||
    data.index.some(x=>!data.cats[x.cat]||!x.images?.length||!x.images.every(a=>/^media\/[a-z0-9.-]+$/.test(a[1]))||
    !/^[a-z0-9-]+$/.test(x.id)||!x.brand?.ar||!x.brand?.en||!x.tag?.ar||!x.tag?.en))throw Error('Invalid archive')
  return data
