@@ -407,8 +407,16 @@ nav a{min-width:28px;justify-content:center}
 :root{--rail:clamp(56px,7.5vw,130px);--display:clamp(50px,7.35vw,134px);--measure:36em;--caption:clamp(14px,1.04vw,19px)}
 .progress{position:absolute;inset:auto 0 0;height:3px;transform-origin:left;transform:scaleX(var(--read,0));background:var(--blue);pointer-events:none}
 [dir=rtl] .progress{transform-origin:right}
-.threshold{position:relative;isolation:isolate;height:clamp(32px,4.3vw,84px);overflow:hidden;background:linear-gradient(180deg,var(--navy),var(--deep))}
-.threshold:before{content:"";position:absolute;left:-8%;top:48%;width:118%;height:800%;background:var(--paper);border-radius:50% 50% 0 0;box-shadow:0 -5px 0 var(--tint),0 -12px 0 var(--blue),0 -14px 1px var(--deep);transform:rotate(-1.8deg)}
+.threshold{position:relative;height:clamp(32px,4.3vw,84px);pointer-events:none}
+.threshold:before{
+ content:"";position:absolute;inset:auto 0 100%;height:clamp(10px,1.8vw,22px);
+ background:linear-gradient(transparent,rgb(244 245 249 / .16) 23%,rgb(244 245 249 / .85) 78%,var(--paper))
+}
+.threshold:after{
+ content:"";position:absolute;inset:-28% 0 0;
+ background:radial-gradient(ellipse 78% 155% at 56% 151%,transparent 53%,rgb(16 94 254 / .14) 76%,rgb(16 94 254 / .54) 86%,transparent 100%);
+ mask-image:linear-gradient(transparent,#000 22%,#000 42%,transparent 94%)
+}
 [dir=ltr] .threshold{transform:scaleX(-1)}
 #selected{padding-top:clamp(44px,4vw,84px)}
 #archive,#designer{border:0;padding-top:var(--rail)}
